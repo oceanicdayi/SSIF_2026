@@ -1,0 +1,18 @@
+{
+  "created_at_utc": "2026-08-12T08:08:06Z",
+  "python": "3.11.15",
+  "torch": "2.5.1",
+  "cuda": "12.4",
+  "torch_cuda_available": true,
+  "torch_device_count": 4,
+  "torch_primary_gpu": "NVIDIA L40S",
+  "nvidia_smi": [
+    "NVIDIA L40S, 46068 MiB, 45458 MiB, 0 %",
+    "NVIDIA L40S, 46068 MiB, 45458 MiB, 0 %",
+    "NVIDIA L40S, 46068 MiB, 45458 MiB, 0 %",
+    "NVIDIA L40S, 46068 MiB, 45458 MiB, 0 %"
+  ],
+  "project_root": "/home/rtd/dayi_learning/SSIF_V2",
+  "dataset_root": "/home/rtd/dayi_learning/SSIF_V2/Data_formodel",
+  "workspace_root": "/home/rtd/dayi_learning/SSIF_V2/local_workspace"
+}

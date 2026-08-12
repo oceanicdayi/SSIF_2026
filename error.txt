@@ -1,0 +1,22 @@
+ python ssif_v3_local_training.py \
+  --gpu-ids 0 1 2 \
+  --parallel-windows 3
+[2026-08-12T06:38:39+00:00] Dataset ready: training=672, validation=147
+HEAD is now at a775fd8 Merge pull request #4 from oceanicdayi/cursor/split-ew-training-cells-3d33
+HEAD is now at a775fd8 Merge pull request #4 from oceanicdayi/cursor/split-ew-training-cells-3d33
+a775fd87442057188fbee3769d9cd68882081aeb
+[2026-08-12T06:38:40+00:00] Using upstream repo commit: a775fd87442057188fbee3769d9cd68882081aeb
+[2026-08-12T06:38:40+00:00] Environment recorded at /home/rtd/dayi_learning/SSIF_V2/local_workspace/reports/training_seed_20260803/environment.json
+[2026-08-12T06:38:41+00:00] Staged archive ready: /home/rtd/dayi_learning/SSIF_V2/local_workspace/staged_archive (819 files, sha=02847d0bc469a30db1f409a21234746cd7b610d424614c025d7aa9e776be69b2)
+[2026-08-12T06:39:35+00:00] Archive validation passed
+Traceback (most recent call last):
+  File "/home/rtd/dayi_learning/SSIF_V2/ssif_v3_local_training.py", line 1628, in <module>
+    main()
+  File "/home/rtd/dayi_learning/SSIF_V2/ssif_v3_local_training.py", line 1624, in main
+    runner.run()
+  File "/home/rtd/dayi_learning/SSIF_V2/ssif_v3_local_training.py", line 1536, in run
+    self.ensure_formal_manifest()
+  File "/home/rtd/dayi_learning/SSIF_V2/ssif_v3_local_training.py", line 839, in ensure_formal_manifest
+    raise RuntimeError(
+RuntimeError: Existing split_manifest.json does not match current inventory/policy. Use a new prepared version instead of overwriting /home/rtd/dayi_learning/SSIF_V2/local_workspace/prepared/preassigned_v20260803/split_manifest.json.
+

@@ -1,0 +1,73 @@
+{
+  "created_at_utc": "2026-08-12T10:42:37Z",
+  "project_root": "/home/rtd/dayi_learning/SSIF_V2",
+  "dataset_root": "/home/rtd/dayi_learning/SSIF_V2/Data_formodel",
+  "train_data": "/home/rtd/dayi_learning/SSIF_V2/Data_formodel/training",
+  "validation_data": "/home/rtd/dayi_learning/SSIF_V2/Data_formodel/validation",
+  "staged_archive": "/home/rtd/dayi_learning/SSIF_V2/local_workspace/staged_archive",
+  "training_inventory_sha256": "1144cf3dceae5fb52bcee20aee89e444a538553e5247c89c03513c4706c0a1f6",
+  "validation_inventory_sha256": "de81b9eae325a6eeefd3878d501317a95016876c024197b92bd9e27cdeb48f3f",
+  "combined_inventory_sha256": "02847d0bc469a30db1f409a21234746cd7b610d424614c025d7aa9e776be69b2",
+  "data_fingerprint_sha256": "ba949b50bd0478e37be40bd066ac67804c90b054df49c5f0b0ca4fbe1405d201",
+  "split_membership_sha256": "bd199a0e65f5448464d6c081a1cfe7719436ccc04ae7412d67245aa79736c9de",
+  "split_manifest": "/home/rtd/dayi_learning/SSIF_V2/local_workspace/prepared/preassigned_v20260812/split_manifest.json",
+  "quick_split_manifest": "/home/rtd/dayi_learning/SSIF_V2/local_workspace/prepared/preassigned_v20260812/quick_diagnostic/split_manifest.json",
+  "prepared_version": "preassigned_v20260812",
+  "split_policy": {
+    "policy": "preassigned_training_plus_stratified_validation_pool",
+    "seed": 20260803,
+    "validation_pool_ratios": {
+      "validation": 0.5,
+      "calibration": 0.25,
+      "test": 0.25
+    },
+    "magnitude_bins": "0.5",
+    "train_source": "training",
+    "non_train_source": "validation",
+    "combined_inventory_sha256": "02847d0bc469a30db1f409a21234746cd7b610d424614c025d7aa9e776be69b2",
+    "windows": [
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40
+    ],
+    "label_horizon": 120,
+    "min_label_valid_fraction": 0.8,
+    "min_window_valid_fraction": 0.8
+  },
+  "role_counts": {
+    "train": 672,
+    "validation": 73,
+    "calibration": 36,
+    "test": 36
+  },
+  "source_counts": {
+    "training_files": 672,
+    "validation_files": 147,
+    "eligible_train_events": 672,
+    "eligible_validation_pool_events": 145,
+    "excluded_source_files": 2
+  },
+  "quick_model_dir": "/home/rtd/dayi_learning/SSIF_V2/local_workspace/models/quick_EW10_preassigned",
+  "full_model_dir": "/home/rtd/dayi_learning/SSIF_V2/local_workspace/models/ssif_v3_seed_20260803",
+  "windows": [
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40
+  ],
+  "seed": 20260803,
+  "label_horizon": 120,
+  "min_valid_fraction": 0.8,
+  "min_precision": 0.9,
+  "flags": {
+    "quick": true,
+    "formal": true
+  }
+}

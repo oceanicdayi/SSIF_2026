@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-08-12T03:42:12.309526+00:00",
+  "random_seed": 20260803,
+  "strategy": "event-level stratified split (0.5-mag bins), 70/15/15",
+  "total_events": 966,
+  "splits": {
+    "training": {
+      "events": 672,
+      "magnitude_min": 3.02,
+      "magnitude_max": 7.3,
+      "magnitude_mean": 4.2918
+    },
+    "validation": {
+      "events": 147,
+      "magnitude_min": 2.97,
+      "magnitude_max": 7.01,
+      "magnitude_mean": 4.3136
+    },
+    "testing": {
+      "events": 147,
+      "magnitude_min": 2.53,
+      "magnitude_max": 7.2,
+      "magnitude_mean": 4.314
+    }
+  }
+}

@@ -1,0 +1,28 @@
+# Raw event data (large JSON files)
+Data_formodel/training/
+Data_formodel/validation/
+Data_formodel/testing/
+
+# Staged symlink archive
+local_workspace/staged_archive/
+
+# Intermediate split preparation artifacts
+local_workspace/prepared/
+
+# Large prediction CSVs (~52 MB each)
+local_workspace/eval_*/predictions_*.csv
+
+# Upstream vendor repo (pinned separately)
+_vendor/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Jupyter outputs (optional: remove if you want to keep them)
+# *.ipynb
+
+# OS
+.DS_Store

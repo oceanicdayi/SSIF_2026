@@ -1,0 +1,12 @@
+name: ssif-local
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=1.24,<3
+  - pandas>=2,<3
+  - pytorch>=2.1
+  - pytorch-cuda=12.4
+  - pip

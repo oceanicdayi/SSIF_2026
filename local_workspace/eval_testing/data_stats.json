@@ -1,0 +1,25 @@
+{
+  "n_files": 147,
+  "n_events": 147,
+  "n_records": 76827,
+  "skipped_files": 0,
+  "skipped_stations": 13442,
+  "missing_fraction": 0.14725450228391437,
+  "class_counts": {
+    "0": 0,
+    "1": 59546,
+    "2": 8579,
+    "3": 4886,
+    "4": 2285,
+    "5-": 1372,
+    "5+": 113,
+    "6-": 25,
+    "6+": 16,
+    "7": 5
+  },
+  "min_full_valid_fraction": 0.8,
+  "min_series_length": 40,
+  "label_horizon": 120,
+  "require_label_horizon": true,
+  "n_common_cohort_records": 76565
+}

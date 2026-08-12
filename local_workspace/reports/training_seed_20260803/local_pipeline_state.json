@@ -1,0 +1,98 @@
+{
+  "created_at": "2026-08-07T09:02:11+00:00",
+  "project_root": "/home/rtd/dayi_learning/SSIF",
+  "dataset_root": "/home/rtd/dayi_learning/SSIF/Data_formodel",
+  "workspace_root": "/home/rtd/dayi_learning/SSIF/local_workspace",
+  "repo_root": "/home/rtd/dayi_learning/SSIF/_vendor/SSIF_V3_repo",
+  "steps": {
+    "inputs": {
+      "status": "done",
+      "updated_at": "2026-08-12T08:08:05+00:00",
+      "training_count": 672,
+      "validation_count": 147
+    },
+    "repo_sync": {
+      "status": "done",
+      "updated_at": "2026-08-12T08:08:06+00:00",
+      "repo_root": "/home/rtd/dayi_learning/SSIF_V2/_vendor/SSIF_V3_repo",
+      "repo_url": "https://github.com/oceanicdayi/SSIF_V3.git",
+      "repo_ref": "a775fd87442057188fbee3769d9cd68882081aeb",
+      "repo_sha": "a775fd87442057188fbee3769d9cd68882081aeb"
+    },
+    "upstream_imports": {
+      "status": "done",
+      "updated_at": "2026-08-12T08:08:06+00:00",
+      "repo_root": "/home/rtd/dayi_learning/SSIF_V2/_vendor/SSIF_V3_repo"
+    },
+    "environment": {
+      "status": "done",
+      "updated_at": "2026-08-12T08:08:06+00:00",
+      "environment_path": "/home/rtd/dayi_learning/SSIF_V2/local_workspace/reports/training_seed_20260803/environment.json"
+    },
+    "stage_archive": {
+      "status": "done",
+      "updated_at": "2026-08-12T08:08:06+00:00",
+      "staged_archive": "/home/rtd/dayi_learning/SSIF_V2/local_workspace/staged_archive",
+      "combined_inventory_sha256": "02847d0bc469a30db1f409a21234746cd7b610d424614c025d7aa9e776be69b2",
+      "staged_count": 819
+    },
+    "archive_validation": {
+      "status": "done",
+      "updated_at": "2026-08-12T08:09:01+00:00",
+      "report_path": "/home/rtd/dayi_learning/SSIF_V2/local_workspace/reports/training_seed_20260803/archive_validation.json"
+    },
+    "formal_manifest": {
+      "status": "done",
+      "updated_at": "2026-08-12T08:09:39+00:00",
+      "split_manifest": "/home/rtd/dayi_learning/SSIF_V2/local_workspace/prepared/preassigned_v20260812/split_manifest.json",
+      "data_fingerprint_sha256": "ba949b50bd0478e37be40bd066ac67804c90b054df49c5f0b0ca4fbe1405d201",
+      "split_membership_sha256": "bd199a0e65f5448464d6c081a1cfe7719436ccc04ae7412d67245aa79736c9de",
+      "role_counts": {
+        "train": 672,
+        "validation": 73,
+        "calibration": 36,
+        "test": 36
+      }
+    },
+    "quick_split": {
+      "status": "done",
+      "updated_at": "2026-08-12T08:10:15+00:00",
+      "quick_split_manifest": "/home/rtd/dayi_learning/SSIF_V2/local_workspace/prepared/preassigned_v20260812/quick_diagnostic/split_manifest.json"
+    },
+    "quick_training": {
+      "status": "done",
+      "updated_at": "2026-08-12T08:10:15+00:00",
+      "result": "skipped_existing",
+      "run_dir": "/home/rtd/dayi_learning/SSIF_V2/local_workspace/models/quick_EW10_preassigned/EW10"
+    },
+    "formal_prepare": {
+      "status": "done",
+      "updated_at": "2026-08-12T08:10:15+00:00",
+      "completed": [],
+      "pending": [
+        "EW10",
+        "EW15",
+        "EW20",
+        "EW25",
+        "EW30",
+        "EW35",
+        "EW40"
+      ],
+      "progress_path": "/home/rtd/dayi_learning/SSIF_V2/local_workspace/reports/training_seed_20260803/full_training_progress.json"
+    },
+    "formal_training": {
+      "status": "done",
+      "updated_at": "2026-08-12T10:42:37+00:00",
+      "summary_path": "/home/rtd/dayi_learning/SSIF_V2/local_workspace/models/ssif_v3_seed_20260803/summary.json",
+      "csv_path": "/home/rtd/dayi_learning/SSIF_V2/local_workspace/reports/training_seed_20260803/model_performance_by_window.csv",
+      "live_log": "/home/rtd/dayi_learning/SSIF_V2/local_workspace/reports/training_seed_20260803/full_training_live.log",
+      "progress_path": "/home/rtd/dayi_learning/SSIF_V2/local_workspace/reports/training_seed_20260803/full_training_progress.json"
+    },
+    "run_inventory": {
+      "status": "done",
+      "updated_at": "2026-08-12T10:42:37+00:00",
+      "inventory_path": "/home/rtd/dayi_learning/SSIF_V2/local_workspace/reports/training_seed_20260803/run_inventory.json"
+    }
+  },
+  "updated_at": "2026-08-12T10:42:37+00:00"
+}

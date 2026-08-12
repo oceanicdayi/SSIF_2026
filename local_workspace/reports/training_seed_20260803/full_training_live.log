@@ -1,0 +1,3624 @@
+
+===== BEGIN EW10 =====
+[train-all] device=cuda; records=503402; windows=(10,); parallel_windows=1
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/nn/modules/transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+[EW10] start training on cuda; train=401285 val=51401
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:224: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+[EW10] epoch 01/30 loss=0.8051 val_AP=0.4867 thr=0.983 P=0.904 POD=0.302 F1=0.453
+[EW10] epoch 02/30 loss=0.7631 val_AP=0.4915 thr=0.753 P=0.930 POD=0.317 F1=0.473
+
+===== BEGIN EW10 =====
+
+===== BEGIN EW20 =====
+
+===== BEGIN EW30 =====
+[train-all] device=cuda; records=503402; windows=(20,); parallel_windows=1
+[train-all] device=cuda; records=503402; windows=(30,); parallel_windows=1
+[train-all] device=cuda; records=503402; windows=(10,); parallel_windows=1
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/nn/modules/transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/nn/modules/transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/nn/modules/transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+[EW20] start training on cuda; train=401262 val=51399
+[EW30] start training on cuda; train=401266 val=51399
+[EW10] start training on cuda; train=401285 val=51401
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:224: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:224: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+[EW30] epoch 01/30 loss=0.4256 val_AP=0.8873 thr=0.784 P=0.923 POD=0.754 F1=0.830
+[EW10] epoch 01/30 loss=0.8051 val_AP=0.4867 thr=0.983 P=0.904 POD=0.302 F1=0.453
+[EW20] epoch 01/30 loss=0.6289 val_AP=0.7178 thr=0.554 P=0.907 POD=0.578 F1=0.706
+[EW30] epoch 02/30 loss=0.3302 val_AP=0.8919 thr=0.440 P=0.904 POD=0.762 F1=0.827
+[EW10] epoch 02/30 loss=0.7631 val_AP=0.4915 thr=0.753 P=0.930 POD=0.317 F1=0.473
+[EW20] epoch 02/30 loss=0.5672 val_AP=0.7190 thr=0.476 P=0.900 POD=0.581 F1=0.706
+[EW30] epoch 03/30 loss=0.3207 val_AP=0.8873 thr=0.875 P=0.900 POD=0.763 F1=0.826
+[EW10] epoch 03/30 loss=0.7531 val_AP=0.4861 thr=0.911 P=0.903 POD=0.324 F1=0.476
+[EW20] epoch 03/30 loss=0.5556 val_AP=0.7106 thr=0.476 P=0.910 POD=0.576 F1=0.705
+[EW30] epoch 04/30 loss=0.3129 val_AP=0.8866 thr=0.748 P=0.900 POD=0.768 F1=0.829
+[EW10] epoch 04/30 loss=0.7360 val_AP=0.4865 thr=0.947 P=0.906 POD=0.321 F1=0.475
+[EW20] epoch 04/30 loss=0.5426 val_AP=0.7139 thr=0.858 P=0.905 POD=0.579 F1=0.706
+[EW30] epoch 05/30 loss=0.3067 val_AP=0.8920 thr=0.846 P=0.903 POD=0.764 F1=0.828
+[EW10] epoch 05/30 loss=0.7177 val_AP=0.4894 thr=0.948 P=0.917 POD=0.319 F1=0.473
+[EW20] epoch 05/30 loss=0.5299 val_AP=0.7058 thr=0.925 P=0.958 POD=0.546 F1=0.696
+[EW30] epoch 06/30 loss=0.3060 val_AP=0.8904 thr=0.875 P=0.902 POD=0.769 F1=0.831
+[EW10] epoch 06/30 loss=0.7009 val_AP=0.4898 thr=0.967 P=0.910 POD=0.326 F1=0.480
+[EW20] epoch 06/30 loss=0.5196 val_AP=0.7116 thr=0.903 P=0.901 POD=0.576 F1=0.703
+[EW30] epoch 07/30 loss=0.2998 val_AP=0.8937 thr=0.841 P=0.918 POD=0.763 F1=0.834
+[EW10] epoch 07/30 loss=0.6879 val_AP=0.4883 thr=0.966 P=0.903 POD=0.322 F1=0.475
+[EW20] epoch 07/30 loss=0.5097 val_AP=0.7132 thr=0.788 P=0.913 POD=0.579 F1=0.708
+[EW30] epoch 08/30 loss=0.2947 val_AP=0.8898 thr=0.909 P=0.900 POD=0.768 F1=0.829
+[EW10] epoch 08/30 loss=0.6764 val_AP=0.4885 thr=0.940 P=0.904 POD=0.325 F1=0.478
+[EW10] early stopping at epoch 8
+[EW10] finished best_epoch=2 thr=0.805 test_F1=0.491
+[
+  {
+    "window": 10,
+    "best_epoch": 2,
+    "threshold": 0.8052750825881958,
+    "validation": {
+      "window": 10,
+      "threshold": 0.8052750825881958,
+      "n_samples": 51401,
+      "class_accuracy": 0.7733701678955662,
+      "off1_accuracy": 0.9001186747339546,
+      "mae_class_index": 0.35662730297075934,
+      "average_precision": 0.4914910830266855,
+      "alert": {
+        "tp": 761,
+        "fp": 44,
+        "tn": 48937,
+        "fn": 1659,
+        "precision": 0.9453416149068323,
+        "pod": 0.31446280991735537,
+        "recall": 0.31446280991735537,
+        "f1": 0.471937984496124,
+        "fpr": 0.0008983075069925073,
+        "far": 0.0546583850931677,
+        "miss_rate": 0.6855371900826446,
+        "accuracy": 0.9668683488648081
+      },
+      "persistence_baseline": {
+        "tp": 517,
+        "fp": 0,
+        "tn": 48981,
+        "fn": 1903,
+        "precision": 1.0,
+        "pod": 0.21363636363636362,
+        "recall": 0.21363636363636362,
+        "f1": 0.35205992509363293,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.7863636363636364,
+        "accuracy": 0.962977373981051
+      },
+      "anticipatory_positive": {
+        "n": 1903,
+        "recall": 0.1282186022070415
+      },
+      "event_macro": {
+        "precision": 0.5587176761847628,
+        "pod": 0.41337575628424555,
+        "f1": 0.43463474977887984,
+        "fpr": 0.0009058872400256588,
+        "far": 0.11138541659874236,
+        "miss_rate": 0.2979644499013214,
+        "accuracy": 0.9652716092940898
+      },
+      "event_any_station": {
+        "tp": 60,
+        "fp": 5,
+        "tn": 23,
+        "fn": 9,
+        "precision": 0.9230769230769231,
+        "pod": 0.8695652173913043,
+        "recall": 0.8695652173913043,
+        "f1": 0.8955223880597014,
+        "fpr": 0.17857142857142858,
+        "far": 0.07692307692307693,
+        "miss_rate": 0.13043478260869565,
+        "accuracy": 0.8556701030927835
+      },
+      "retrospective_positive_lead": {
+        "n": 244,
+        "min": 1,
+        "q1": 2.0,
+        "median": 4.0,
+        "q3": 6.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.6885245901639344,
+        "frac_ge_5": 0.4098360655737705,
+        "frac_ge_10": 0.020491803278688523
+      }
+    },
+    "calibration": {
+      "window": 10,
+      "threshold": 0.8052750825881958,
+      "n_samples": 25279,
+      "class_accuracy": 0.8342102140116302,
+      "off1_accuracy": 0.9382886981288817,
+      "mae_class_index": 0.24510463230349303,
+      "average_precision": 0.4561752747699221,
+      "alert": {
+        "tp": 293,
+        "fp": 28,
+        "tn": 24441,
+        "fn": 517,
+        "precision": 0.9127725856697819,
+        "pod": 0.3617283950617284,
+        "recall": 0.3617283950617284,
+        "f1": 0.5181255526083112,
+        "fpr": 0.0011443050390289753,
+        "far": 0.08722741433021806,
+        "miss_rate": 0.6382716049382716,
+        "accuracy": 0.978440602871949
+      },
+      "persistence_baseline": {
+        "tp": 247,
+        "fp": 0,
+        "tn": 24469,
+        "fn": 563,
+        "precision": 1.0,
+        "pod": 0.30493827160493825,
+        "recall": 0.30493827160493825,
+        "f1": 0.467360454115421,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.6950617283950618,
+        "accuracy": 0.9777285493888208
+      },
+      "anticipatory_positive": {
+        "n": 563,
+        "recall": 0.08170515097690942
+      },
+      "event_macro": {
+        "precision": 0.45713905317797865,
+        "pod": 0.3880275267352283,
+        "f1": 0.3890610809998892,
+        "fpr": 0.0010905445690129868,
+        "far": 0.10536094682202139,
+        "miss_rate": 0.21613913993143838,
+        "accuracy": 0.9786106691167692
+      },
+      "event_any_station": {
+        "tp": 25,
+        "fp": 2,
+        "tn": 17,
+        "fn": 4,
+        "precision": 0.9259259259259259,
+        "pod": 0.8620689655172413,
+        "recall": 0.8620689655172413,
+        "f1": 0.8928571428571429,
+        "fpr": 0.10526315789473684,
+        "far": 0.07407407407407407,
+        "miss_rate": 0.13793103448275862,
+        "accuracy": 0.875
+      },
+      "retrospective_positive_lead": {
+        "n": 46,
+        "min": 1,
+        "q1": 1.0,
+        "median": 2.0,
+        "q3": 3.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.391304347826087,
+        "frac_ge_5": 0.15217391304347827,
+        "frac_ge_10": 0.021739130434782608
+      }
+    },
+    "test": {
+      "window": 10,
+      "threshold": 0.8052750825881958,
+      "n_samples": 24771,
+      "class_accuracy": 0.8388034395058738,
+      "off1_accuracy": 0.9541802914698639,
+      "mae_class_index": 0.22873521456541923,
+      "average_precision": 0.5483023329171544,
+      "alert": {
+        "tp": 259,
+        "fp": 37,
+        "tn": 23975,
+        "fn": 500,
+        "precision": 0.875,
+        "pod": 0.3412384716732543,
+        "recall": 0.3412384716732543,
+        "f1": 0.490995260663507,
+        "fpr": 0.001540896218557388,
+        "far": 0.125,
+        "miss_rate": 0.6587615283267457,
+        "accuracy": 0.9783214242460943
+      },
+      "persistence_baseline": {
+        "tp": 213,
+        "fp": 0,
+        "tn": 24012,
+        "fn": 546,
+        "precision": 1.0,
+        "pod": 0.28063241106719367,
+        "recall": 0.28063241106719367,
+        "f1": 0.4382716049382716,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.7193675889328063,
+        "accuracy": 0.9779580961608332
+      },
+      "anticipatory_positive": {
+        "n": 546,
+        "recall": 0.08424908424908426
+      },
+      "event_macro": {
+        "precision": 0.4208162356258893,
+        "pod": 0.35910565991878923,
+        "f1": 0.36777387261627204,
+        "fpr": 0.0015009383024053382,
+        "far": 0.16251709770744402,
+        "miss_rate": 0.26589434008121066,
+        "accuracy": 0.9758966223334609
+      },
+      "event_any_station": {
+        "tp": 25,
+        "fp": 3,
+        "tn": 15,
+        "fn": 5,
+        "precision": 0.8928571428571429,
+        "pod": 0.8333333333333334,
+        "recall": 0.8333333333333334,
+        "f1": 0.8620689655172413,
+        "fpr": 0.16666666666666666,
+        "far": 0.10714285714285714,
+        "miss_rate": 0.16666666666666666,
+        "accuracy": 0.8333333333333334
+      },
+      "retrospective_positive_lead": {
+        "n": 46,
+        "min": 1,
+        "q1": 1.0,
+        "median": 2.0,
+        "q3": 4.75,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.41304347826086957,
+        "frac_ge_5": 0.2608695652173913,
+        "frac_ge_10": 0.0
+      }
+    }
+  }
+]
+===== END EW10 =====
+
+===== BEGIN EW35 =====
+[train-all] device=cuda; records=503402; windows=(35,); parallel_windows=1
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/nn/modules/transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+[EW35] start training on cuda; train=401347 val=51408
+[EW20] epoch 08/30 loss=0.5033 val_AP=0.7184 thr=0.772 P=0.904 POD=0.577 F1=0.705
+[EW20] early stopping at epoch 8
+[EW20] finished best_epoch=2 thr=0.472 test_F1=0.760
+[
+  {
+    "window": 20,
+    "best_epoch": 2,
+    "threshold": 0.47245559096336365,
+    "validation": {
+      "window": 20,
+      "threshold": 0.47245559096336365,
+      "n_samples": 51399,
+      "class_accuracy": 0.8323702795774237,
+      "off1_accuracy": 0.9385202046732427,
+      "mae_class_index": 0.24432381952956284,
+      "average_precision": 0.7190268757038685,
+      "alert": {
+        "tp": 1405,
+        "fp": 158,
+        "tn": 48821,
+        "fn": 1015,
+        "precision": 0.8989123480486244,
+        "pod": 0.5805785123966942,
+        "recall": 0.5805785123966942,
+        "f1": 0.7054983680642731,
+        "fpr": 0.0032258723126237774,
+        "far": 0.10108765195137556,
+        "miss_rate": 0.4194214876033058,
+        "accuracy": 0.9771785443296562
+      },
+      "persistence_baseline": {
+        "tp": 1202,
+        "fp": 0,
+        "tn": 48979,
+        "fn": 1218,
+        "precision": 1.0,
+        "pod": 0.49669421487603305,
+        "recall": 0.49669421487603305,
+        "f1": 0.6637217007178354,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.503305785123967,
+        "accuracy": 0.9763030409151929
+      },
+      "anticipatory_positive": {
+        "n": 1218,
+        "recall": 0.16666666666666666
+      },
+      "event_macro": {
+        "precision": 0.5849497130771474,
+        "pod": 0.5677302509078319,
+        "f1": 0.5574829596845675,
+        "fpr": 0.003832659073508803,
+        "far": 0.08515337970635779,
+        "miss_rate": 0.14360995527773512,
+        "accuracy": 0.975760140291472
+      },
+      "event_any_station": {
+        "tp": 64,
+        "fp": 1,
+        "tn": 27,
+        "fn": 5,
+        "precision": 0.9846153846153847,
+        "pod": 0.927536231884058,
+        "recall": 0.927536231884058,
+        "f1": 0.9552238805970149,
+        "fpr": 0.03571428571428571,
+        "far": 0.015384615384615385,
+        "miss_rate": 0.07246376811594203,
+        "accuracy": 0.9381443298969072
+      },
+      "retrospective_positive_lead": {
+        "n": 203,
+        "min": 1,
+        "q1": 2.0,
+        "median": 6.0,
+        "q3": 9.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.7142857142857143,
+        "frac_ge_5": 0.5714285714285714,
+        "frac_ge_10": 0.22660098522167488
+      }
+    },
+    "calibration": {
+      "window": 20,
+      "threshold": 0.47245559096336365,
+      "n_samples": 25276,
+      "class_accuracy": 0.8864535527773382,
+      "off1_accuracy": 0.9620588700743788,
+      "mae_class_index": 0.16090362399113783,
+      "average_precision": 0.6990400087825765,
+      "alert": {
+        "tp": 509,
+        "fp": 50,
+        "tn": 24416,
+        "fn": 301,
+        "precision": 0.9105545617173524,
+        "pod": 0.6283950617283951,
+        "recall": 0.6283950617283951,
+        "f1": 0.743608473338203,
+        "fpr": 0.002043652415597155,
+        "far": 0.08944543828264759,
+        "miss_rate": 0.37160493827160496,
+        "accuracy": 0.9861133090678905
+      },
+      "persistence_baseline": {
+        "tp": 450,
+        "fp": 0,
+        "tn": 24466,
+        "fn": 360,
+        "precision": 1.0,
+        "pod": 0.5555555555555556,
+        "recall": 0.5555555555555556,
+        "f1": 0.7142857142857143,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.4444444444444444,
+        "accuracy": 0.9857572400696313
+      },
+      "anticipatory_positive": {
+        "n": 360,
+        "recall": 0.1638888888888889
+      },
+      "event_macro": {
+        "precision": 0.5193182763352642,
+        "pod": 0.5077577286524776,
+        "f1": 0.5011213148631766,
+        "fpr": 0.002443840160509711,
+        "far": 0.10568172366473583,
+        "miss_rate": 0.09640893801418914,
+        "accuracy": 0.9862793646497195
+      },
+      "event_any_station": {
+        "tp": 27,
+        "fp": 3,
+        "tn": 16,
+        "fn": 2,
+        "precision": 0.9,
+        "pod": 0.9310344827586207,
+        "recall": 0.9310344827586207,
+        "f1": 0.9152542372881356,
+        "fpr": 0.15789473684210525,
+        "far": 0.1,
+        "miss_rate": 0.06896551724137931,
+        "accuracy": 0.8958333333333334
+      },
+      "retrospective_positive_lead": {
+        "n": 59,
+        "min": 1,
+        "q1": 3.0,
+        "median": 7.0,
+        "q3": 9.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.7796610169491526,
+        "frac_ge_5": 0.6271186440677966,
+        "frac_ge_10": 0.2033898305084746
+      }
+    },
+    "test": {
+      "window": 20,
+      "threshold": 0.47245559096336365,
+      "n_samples": 24771,
+      "class_accuracy": 0.8810706067579024,
+      "off1_accuracy": 0.9743248153082233,
+      "mae_class_index": 0.1562714464494772,
+      "average_precision": 0.7708191161468316,
+      "alert": {
+        "tp": 503,
+        "fp": 62,
+        "tn": 23950,
+        "fn": 256,
+        "precision": 0.8902654867256637,
+        "pod": 0.6627140974967062,
+        "recall": 0.6627140974967062,
+        "f1": 0.7598187311178247,
+        "fpr": 0.0025820423121772447,
+        "far": 0.10973451327433628,
+        "miss_rate": 0.3372859025032938,
+        "accuracy": 0.9871624076541117
+      },
+      "persistence_baseline": {
+        "tp": 428,
+        "fp": 0,
+        "tn": 24012,
+        "fn": 331,
+        "precision": 1.0,
+        "pod": 0.5638998682476943,
+        "recall": 0.5638998682476943,
+        "f1": 0.7211457455770851,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.43610013175230566,
+        "accuracy": 0.9866376004198458
+      },
+      "anticipatory_positive": {
+        "n": 331,
+        "recall": 0.22658610271903323
+      },
+      "event_macro": {
+        "precision": 0.5448589559594995,
+        "pod": 0.5616021708860882,
+        "f1": 0.5442637362272308,
+        "fpr": 0.003012952118480129,
+        "far": 0.05930771070716723,
+        "miss_rate": 0.06339782911391174,
+        "accuracy": 0.9859444460101848
+      },
+      "event_any_station": {
+        "tp": 29,
+        "fp": 0,
+        "tn": 18,
+        "fn": 1,
+        "precision": 1.0,
+        "pod": 0.9666666666666667,
+        "recall": 0.9666666666666667,
+        "f1": 0.983050847457627,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.03333333333333333,
+        "accuracy": 0.9791666666666666
+      },
+      "retrospective_positive_lead": {
+        "n": 75,
+        "min": 1,
+        "q1": 3.0,
+        "median": 6.0,
+        "q3": 10.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.8,
+        "frac_ge_5": 0.6266666666666667,
+        "frac_ge_10": 0.26666666666666666
+      }
+    }
+  }
+]
+===== END EW20 =====
+
+===== BEGIN EW40 =====
+[EW30] epoch 09/30 loss=0.2930 val_AP=0.8912 thr=0.788 P=0.915 POD=0.761 F1=0.831
+[train-all] device=cuda; records=503402; windows=(40,); parallel_windows=1
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/nn/modules/transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+[EW40] start training on cuda; train=401440 val=51436
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:224: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+[EW35] epoch 01/30 loss=0.3661 val_AP=0.9287 thr=0.189 P=0.904 POD=0.831 F1=0.866
+[EW30] epoch 10/30 loss=0.2905 val_AP=0.8880 thr=0.821 P=0.901 POD=0.764 F1=0.827
+[EW40] epoch 01/30 loss=0.3140 val_AP=0.9313 thr=0.287 P=0.911 POD=0.836 F1=0.872
+[EW35] epoch 02/30 loss=0.2664 val_AP=0.9302 thr=0.638 P=0.905 POD=0.834 F1=0.868
+[EW30] epoch 11/30 loss=0.2893 val_AP=0.8902 thr=0.876 P=0.922 POD=0.757 F1=0.832
+[EW40] epoch 02/30 loss=0.2130 val_AP=0.9522 thr=0.741 P=0.904 POD=0.871 F1=0.887
+[EW35] epoch 03/30 loss=0.2552 val_AP=0.9189 thr=0.644 P=0.901 POD=0.833 F1=0.866
+[EW30] epoch 12/30 loss=0.2879 val_AP=0.8935 thr=0.792 P=0.903 POD=0.768 F1=0.830
+[EW40] epoch 03/30 loss=0.1995 val_AP=0.9527 thr=0.967 P=0.900 POD=0.886 F1=0.893
+[EW35] epoch 04/30 loss=0.2481 val_AP=0.9271 thr=0.774 P=0.905 POD=0.826 F1=0.864
+[EW30] epoch 13/30 loss=0.2864 val_AP=0.8923 thr=0.872 P=0.919 POD=0.756 F1=0.830
+[EW30] early stopping at epoch 13
+[EW30] finished best_epoch=7 thr=0.851 test_F1=0.917
+[
+  {
+    "window": 30,
+    "best_epoch": 7,
+    "threshold": 0.8511099815368652,
+    "validation": {
+      "window": 30,
+      "threshold": 0.8511099815368652,
+      "n_samples": 51399,
+      "class_accuracy": 0.8861456448569038,
+      "off1_accuracy": 0.9744158446662387,
+      "mae_class_index": 0.14208447635168,
+      "average_precision": 0.8936722456965936,
+      "alert": {
+        "tp": 1841,
+        "fp": 159,
+        "tn": 48822,
+        "fn": 577,
+        "precision": 0.9205,
+        "pod": 0.761373035566584,
+        "recall": 0.761373035566584,
+        "f1": 0.8334087822544138,
+        "fpr": 0.0032461566729956514,
+        "far": 0.0795,
+        "miss_rate": 0.23862696443341605,
+        "accuracy": 0.9856806552656666
+      },
+      "persistence_baseline": {
+        "tp": 1543,
+        "fp": 0,
+        "tn": 48981,
+        "fn": 875,
+        "precision": 1.0,
+        "pod": 0.6381306865177833,
+        "recall": 0.6381306865177833,
+        "f1": 0.7790961878313556,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.3618693134822167,
+        "accuracy": 0.9829763224965467
+      },
+      "anticipatory_positive": {
+        "n": 875,
+        "recall": 0.3405714285714286
+      },
+      "event_macro": {
+        "precision": 0.6338785757142925,
+        "pod": 0.6072788250175875,
+        "f1": 0.61463564825569,
+        "fpr": 0.004866269947598398,
+        "far": 0.025915238718697168,
+        "miss_rate": 0.1040613811679796,
+        "accuracy": 0.9843848224132533
+      },
+      "event_any_station": {
+        "tp": 64,
+        "fp": 0,
+        "tn": 28,
+        "fn": 5,
+        "precision": 1.0,
+        "pod": 0.927536231884058,
+        "recall": 0.927536231884058,
+        "f1": 0.9624060150375939,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.07246376811594203,
+        "accuracy": 0.9484536082474226
+      },
+      "retrospective_positive_lead": {
+        "n": 298,
+        "min": 1,
+        "q1": 5.0,
+        "median": 10.0,
+        "q3": 13.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.9060402684563759,
+        "frac_ge_5": 0.7751677852348994,
+        "frac_ge_10": 0.5033557046979866
+      }
+    },
+    "calibration": {
+      "window": 30,
+      "threshold": 0.8511099815368652,
+      "n_samples": 25276,
+      "class_accuracy": 0.9317138787782877,
+      "off1_accuracy": 0.989001424275993,
+      "mae_class_index": 0.07956163949992087,
+      "average_precision": 0.9258941976714141,
+      "alert": {
+        "tp": 654,
+        "fp": 47,
+        "tn": 24419,
+        "fn": 156,
+        "precision": 0.9329529243937232,
+        "pod": 0.8074074074074075,
+        "recall": 0.8074074074074075,
+        "f1": 0.8656518861681006,
+        "fpr": 0.001921033270661326,
+        "far": 0.06704707560627675,
+        "miss_rate": 0.1925925925925926,
+        "accuracy": 0.9919686659281531
+      },
+      "persistence_baseline": {
+        "tp": 534,
+        "fp": 0,
+        "tn": 24466,
+        "fn": 276,
+        "precision": 1.0,
+        "pod": 0.6592592592592592,
+        "recall": 0.6592592592592592,
+        "f1": 0.7946428571428571,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.34074074074074073,
+        "accuracy": 0.9890805507200506
+      },
+      "anticipatory_positive": {
+        "n": 276,
+        "recall": 0.43478260869565216
+      },
+      "event_macro": {
+        "precision": 0.5528841444505169,
+        "pod": 0.5280503553401612,
+        "f1": 0.536931006783728,
+        "fpr": 0.0025721094997284435,
+        "far": 0.051282522216149685,
+        "miss_rate": 0.07611631132650544,
+        "accuracy": 0.9921390547387982
+      },
+      "event_any_station": {
+        "tp": 27,
+        "fp": 2,
+        "tn": 17,
+        "fn": 2,
+        "precision": 0.9310344827586207,
+        "pod": 0.9310344827586207,
+        "recall": 0.9310344827586207,
+        "f1": 0.9310344827586207,
+        "fpr": 0.10526315789473684,
+        "far": 0.06896551724137931,
+        "miss_rate": 0.06896551724137931,
+        "accuracy": 0.9166666666666666
+      },
+      "retrospective_positive_lead": {
+        "n": 120,
+        "min": 1,
+        "q1": 5.0,
+        "median": 8.0,
+        "q3": 11.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.9166666666666666,
+        "frac_ge_5": 0.8416666666666667,
+        "frac_ge_10": 0.4083333333333333
+      }
+    },
+    "test": {
+      "window": 30,
+      "threshold": 0.8511099815368652,
+      "n_samples": 24773,
+      "class_accuracy": 0.9218100351188794,
+      "off1_accuracy": 0.9887377386670972,
+      "mae_class_index": 0.09167238525814395,
+      "average_precision": 0.9305859910930797,
+      "alert": {
+        "tp": 674,
+        "fp": 37,
+        "tn": 23977,
+        "fn": 85,
+        "precision": 0.9479606188466948,
+        "pod": 0.8880105401844532,
+        "recall": 0.8880105401844532,
+        "f1": 0.9170068027210885,
+        "fpr": 0.0015407678854001833,
+        "far": 0.052039381153305204,
+        "miss_rate": 0.11198945981554677,
+        "accuracy": 0.9950752835748597
+      },
+      "persistence_baseline": {
+        "tp": 531,
+        "fp": 0,
+        "tn": 24014,
+        "fn": 228,
+        "precision": 1.0,
+        "pod": 0.6996047430830039,
+        "recall": 0.6996047430830039,
+        "f1": 0.8232558139534883,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.30039525691699603,
+        "accuracy": 0.9907964315989182
+      },
+      "anticipatory_positive": {
+        "n": 228,
+        "recall": 0.6271929824561403
+      },
+      "event_macro": {
+        "precision": 0.5758449743505365,
+        "pod": 0.5811578484869753,
+        "f1": 0.5758793550143914,
+        "fpr": 0.0030843605566371842,
+        "far": 0.02832169231613012,
+        "miss_rate": 0.04384215151302476,
+        "accuracy": 0.9946246474641386
+      },
+      "event_any_station": {
+        "tp": 29,
+        "fp": 0,
+        "tn": 18,
+        "fn": 1,
+        "precision": 1.0,
+        "pod": 0.9666666666666667,
+        "recall": 0.9666666666666667,
+        "f1": 0.983050847457627,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.03333333333333333,
+        "accuracy": 0.9791666666666666
+      },
+      "retrospective_positive_lead": {
+        "n": 143,
+        "min": 1,
+        "q1": 4.0,
+        "median": 6.0,
+        "q3": 10.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.8741258741258742,
+        "frac_ge_5": 0.7132867132867133,
+        "frac_ge_10": 0.2867132867132867
+      }
+    }
+  }
+]
+===== END EW30 =====
+[EW40] epoch 04/30 loss=0.1914 val_AP=0.9559 thr=0.663 P=0.907 POD=0.900 F1=0.903
+[EW35] epoch 05/30 loss=0.2461 val_AP=0.9287 thr=0.930 P=0.908 POD=0.825 F1=0.864
+[EW40] epoch 05/30 loss=0.1899 val_AP=0.9537 thr=0.405 P=0.905 POD=0.890 F1=0.898
+[EW35] epoch 06/30 loss=0.2399 val_AP=0.9296 thr=0.786 P=0.900 POD=0.825 F1=0.861
+[EW40] epoch 06/30 loss=0.1856 val_AP=0.9554 thr=0.498 P=0.901 POD=0.890 F1=0.896
+[EW35] epoch 07/30 loss=0.2378 val_AP=0.9298 thr=0.795 P=0.917 POD=0.832 F1=0.873
+[EW40] epoch 07/30 loss=0.1818 val_AP=0.9530 thr=0.633 P=0.900 POD=0.890 F1=0.895
+[EW35] epoch 08/30 loss=0.2337 val_AP=0.9288 thr=0.762 P=0.900 POD=0.833 F1=0.865
+[EW35] early stopping at epoch 8
+[EW35] finished best_epoch=2 thr=0.640 test_F1=0.915
+[
+  {
+    "window": 35,
+    "best_epoch": 2,
+    "threshold": 0.6395694017410278,
+    "validation": {
+      "window": 35,
+      "threshold": 0.6395694017410278,
+      "n_samples": 51408,
+      "class_accuracy": 0.9058901338313103,
+      "off1_accuracy": 0.9825124494242141,
+      "mae_class_index": 0.11276455026455026,
+      "average_precision": 0.9301896502225175,
+      "alert": {
+        "tp": 2015,
+        "fp": 212,
+        "tn": 48778,
+        "fn": 403,
+        "precision": 0.9048046699595869,
+        "pod": 0.8333333333333334,
+        "recall": 0.8333333333333334,
+        "f1": 0.867599569429494,
+        "fpr": 0.004327413757909778,
+        "far": 0.09519533004041311,
+        "miss_rate": 0.16666666666666666,
+        "accuracy": 0.9880368814192344
+      },
+      "persistence_baseline": {
+        "tp": 1731,
+        "fp": 0,
+        "tn": 48990,
+        "fn": 687,
+        "precision": 1.0,
+        "pod": 0.7158808933002482,
+        "recall": 0.7158808933002482,
+        "f1": 0.8344179320318149,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.2841191066997519,
+        "accuracy": 0.9866363211951448
+      },
+      "anticipatory_positive": {
+        "n": 687,
+        "recall": 0.413391557496361
+      },
+      "event_macro": {
+        "precision": 0.6277794171564174,
+        "pod": 0.6224401629676717,
+        "f1": 0.6226060478079585,
+        "fpr": 0.00652862442730355,
+        "far": 0.032014397276572314,
+        "miss_rate": 0.08890004321789538,
+        "accuracy": 0.9870666034352419
+      },
+      "event_any_station": {
+        "tp": 64,
+        "fp": 0,
+        "tn": 28,
+        "fn": 5,
+        "precision": 1.0,
+        "pod": 0.927536231884058,
+        "recall": 0.927536231884058,
+        "f1": 0.9624060150375939,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.07246376811594203,
+        "accuracy": 0.9484536082474226
+      },
+      "retrospective_positive_lead": {
+        "n": 284,
+        "min": 1,
+        "q1": 4.0,
+        "median": 7.0,
+        "q3": 9.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.823943661971831,
+        "frac_ge_5": 0.6971830985915493,
+        "frac_ge_10": 0.2323943661971831
+      }
+    },
+    "calibration": {
+      "window": 35,
+      "threshold": 0.6395694017410278,
+      "n_samples": 25278,
+      "class_accuracy": 0.9455257536197484,
+      "off1_accuracy": 0.9925231426536909,
+      "mae_class_index": 0.06206978400189889,
+      "average_precision": 0.9447632860802604,
+      "alert": {
+        "tp": 688,
+        "fp": 71,
+        "tn": 24397,
+        "fn": 122,
+        "precision": 0.9064558629776021,
+        "pod": 0.8493827160493828,
+        "recall": 0.8493827160493828,
+        "f1": 0.876991714467814,
+        "fpr": 0.00290174922347556,
+        "far": 0.09354413702239789,
+        "miss_rate": 0.1506172839506173,
+        "accuracy": 0.9923649022865733
+      },
+      "persistence_baseline": {
+        "tp": 588,
+        "fp": 0,
+        "tn": 24468,
+        "fn": 222,
+        "precision": 1.0,
+        "pod": 0.725925925925926,
+        "recall": 0.725925925925926,
+        "f1": 0.8412017167381975,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.2740740740740741,
+        "accuracy": 0.9912176596249703
+      },
+      "anticipatory_positive": {
+        "n": 222,
+        "recall": 0.45045045045045046
+      },
+      "event_macro": {
+        "precision": 0.5452839221803436,
+        "pod": 0.5334751583580122,
+        "f1": 0.5362501193643395,
+        "fpr": 0.0036546161080878397,
+        "far": 0.058882744486323114,
+        "miss_rate": 0.07069150830865448,
+        "accuracy": 0.9925255107054758
+      },
+      "event_any_station": {
+        "tp": 27,
+        "fp": 2,
+        "tn": 17,
+        "fn": 2,
+        "precision": 0.9310344827586207,
+        "pod": 0.9310344827586207,
+        "recall": 0.9310344827586207,
+        "f1": 0.9310344827586207,
+        "fpr": 0.10526315789473684,
+        "far": 0.06896551724137931,
+        "miss_rate": 0.06896551724137931,
+        "accuracy": 0.9166666666666666
+      },
+      "retrospective_positive_lead": {
+        "n": 100,
+        "min": 1,
+        "q1": 4.0,
+        "median": 6.0,
+        "q3": 8.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.82,
+        "frac_ge_5": 0.66,
+        "frac_ge_10": 0.03
+      }
+    },
+    "test": {
+      "window": 35,
+      "threshold": 0.6395694017410278,
+      "n_samples": 24774,
+      "class_accuracy": 0.9386453540001615,
+      "off1_accuracy": 0.9912408169855493,
+      "mae_class_index": 0.07164769516428514,
+      "average_precision": 0.9451852284371494,
+      "alert": {
+        "tp": 683,
+        "fp": 51,
+        "tn": 23964,
+        "fn": 76,
+        "precision": 0.9305177111716622,
+        "pod": 0.8998682476943346,
+        "recall": 0.8998682476943346,
+        "f1": 0.9149363697253852,
+        "fpr": 0.0021236727045596503,
+        "far": 0.06948228882833787,
+        "miss_rate": 0.10013175230566534,
+        "accuracy": 0.9948736578671188
+      },
+      "persistence_baseline": {
+        "tp": 585,
+        "fp": 0,
+        "tn": 24015,
+        "fn": 174,
+        "precision": 1.0,
+        "pod": 0.7707509881422925,
+        "recall": 0.7707509881422925,
+        "f1": 0.8705357142857143,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.22924901185770752,
+        "accuracy": 0.9929765076289658
+      },
+      "anticipatory_positive": {
+        "n": 174,
+        "recall": 0.5632183908045977
+      },
+      "event_macro": {
+        "precision": 0.581162528851828,
+        "pod": 0.5819638543823327,
+        "f1": 0.579108770564466,
+        "fpr": 0.005215765219427713,
+        "far": 0.023004137814838718,
+        "miss_rate": 0.04303614561766735,
+        "accuracy": 0.9942580304552854
+      },
+      "event_any_station": {
+        "tp": 29,
+        "fp": 0,
+        "tn": 18,
+        "fn": 1,
+        "precision": 1.0,
+        "pod": 0.9666666666666667,
+        "recall": 0.9666666666666667,
+        "f1": 0.983050847457627,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.03333333333333333,
+        "accuracy": 0.9791666666666666
+      },
+      "retrospective_positive_lead": {
+        "n": 98,
+        "min": 1,
+        "q1": 2.0,
+        "median": 4.0,
+        "q3": 8.75,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.673469387755102,
+        "frac_ge_5": 0.4897959183673469,
+        "frac_ge_10": 0.20408163265306123
+      }
+    }
+  }
+]
+===== END EW35 =====
+[EW40] epoch 08/30 loss=0.1782 val_AP=0.9562 thr=0.753 P=0.900 POD=0.896 F1=0.898
+[EW40] epoch 09/30 loss=0.1766 val_AP=0.9567 thr=0.882 P=0.900 POD=0.898 F1=0.899
+[EW40] epoch 10/30 loss=0.1750 val_AP=0.9580 thr=0.926 P=0.905 POD=0.897 F1=0.901
+[EW40] epoch 11/30 loss=0.1737 val_AP=0.9577 thr=0.898 P=0.902 POD=0.894 F1=0.898
+[EW40] epoch 12/30 loss=0.1732 val_AP=0.9575 thr=0.896 P=0.907 POD=0.895 F1=0.901
+[EW40] epoch 13/30 loss=0.1720 val_AP=0.9576 thr=0.939 P=0.906 POD=0.897 F1=0.902
+[EW40] epoch 14/30 loss=0.1712 val_AP=0.9571 thr=0.776 P=0.903 POD=0.896 F1=0.899
+[EW40] epoch 15/30 loss=0.1701 val_AP=0.9571 thr=0.870 P=0.902 POD=0.897 F1=0.900
+[EW40] epoch 16/30 loss=0.1683 val_AP=0.9580 thr=0.906 P=0.900 POD=0.894 F1=0.897
+[EW40] early stopping at epoch 16
+[EW40] finished best_epoch=10 thr=0.901 test_F1=0.917
+[
+  {
+    "window": 40,
+    "best_epoch": 10,
+    "threshold": 0.9013146162033081,
+    "validation": {
+      "window": 40,
+      "threshold": 0.9013146162033081,
+      "n_samples": 51436,
+      "class_accuracy": 0.9344233610700676,
+      "off1_accuracy": 0.9884905513648029,
+      "mae_class_index": 0.07766933665137259,
+      "average_precision": 0.9579732052078163,
+      "alert": {
+        "tp": 2215,
+        "fp": 342,
+        "tn": 48675,
+        "fn": 204,
+        "precision": 0.8662495111458741,
+        "pod": 0.9156676312525837,
+        "recall": 0.9156676312525837,
+        "f1": 0.890273311897106,
+        "fpr": 0.006977171185507069,
+        "far": 0.13375048885412594,
+        "miss_rate": 0.08433236874741629,
+        "accuracy": 0.9893848666303756
+      },
+      "persistence_baseline": {
+        "tp": 1950,
+        "fp": 0,
+        "tn": 49017,
+        "fn": 469,
+        "precision": 1.0,
+        "pod": 0.8061182306738321,
+        "recall": 0.8061182306738321,
+        "f1": 0.8926527809567406,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.19388176932616782,
+        "accuracy": 0.9908818726183996
+      },
+      "anticipatory_positive": {
+        "n": 469,
+        "recall": 0.5650319829424307
+      },
+      "event_macro": {
+        "precision": 0.621334173614987,
+        "pod": 0.6405068291053327,
+        "f1": 0.6278137396091237,
+        "fpr": 0.01168515807251821,
+        "far": 0.03845964081800268,
+        "miss_rate": 0.0708333770802342,
+        "accuracy": 0.9885427605133418
+      },
+      "event_any_station": {
+        "tp": 64,
+        "fp": 0,
+        "tn": 28,
+        "fn": 5,
+        "precision": 1.0,
+        "pod": 0.927536231884058,
+        "recall": 0.927536231884058,
+        "f1": 0.9624060150375939,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.07246376811594203,
+        "accuracy": 0.9484536082474226
+      },
+      "retrospective_positive_lead": {
+        "n": 265,
+        "min": 1,
+        "q1": 3.0,
+        "median": 5.0,
+        "q3": 7.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.7660377358490567,
+        "frac_ge_5": 0.5056603773584906,
+        "frac_ge_10": 0.12830188679245283
+      }
+    },
+    "calibration": {
+      "window": 40,
+      "threshold": 0.9013146162033081,
+      "n_samples": 25281,
+      "class_accuracy": 0.9665756892527986,
+      "off1_accuracy": 0.99521379692259,
+      "mae_class_index": 0.038329180016613264,
+      "average_precision": 0.9754895848034272,
+      "alert": {
+        "tp": 771,
+        "fp": 83,
+        "tn": 24388,
+        "fn": 39,
+        "precision": 0.9028103044496487,
+        "pod": 0.9518518518518518,
+        "recall": 0.9518518518518518,
+        "f1": 0.9266826923076924,
+        "fpr": 0.003391769850026562,
+        "far": 0.09718969555035128,
+        "miss_rate": 0.04814814814814815,
+        "accuracy": 0.9951742415252561
+      },
+      "persistence_baseline": {
+        "tp": 697,
+        "fp": 0,
+        "tn": 24471,
+        "fn": 113,
+        "precision": 1.0,
+        "pod": 0.8604938271604938,
+        "recall": 0.8604938271604938,
+        "f1": 0.9250165892501659,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.13950617283950617,
+        "accuracy": 0.9955302401012618
+      },
+      "anticipatory_positive": {
+        "n": 113,
+        "recall": 0.6548672566371682
+      },
+      "event_macro": {
+        "precision": 0.5494679906422381,
+        "pod": 0.5452574718100047,
+        "f1": 0.5445360488128591,
+        "fpr": 0.004598050591061943,
+        "far": 0.013032009357761984,
+        "miss_rate": 0.05890919485666199,
+        "accuracy": 0.9952668211698837
+      },
+      "event_any_station": {
+        "tp": 27,
+        "fp": 0,
+        "tn": 19,
+        "fn": 2,
+        "precision": 1.0,
+        "pod": 0.9310344827586207,
+        "recall": 0.9310344827586207,
+        "f1": 0.9642857142857143,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.06896551724137931,
+        "accuracy": 0.9583333333333334
+      },
+      "retrospective_positive_lead": {
+        "n": 74,
+        "min": 1,
+        "q1": 2.0,
+        "median": 3.0,
+        "q3": 5.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.6891891891891891,
+        "frac_ge_5": 0.32432432432432434,
+        "frac_ge_10": 0.05405405405405406
+      }
+    },
+    "test": {
+      "window": 40,
+      "threshold": 0.9013146162033081,
+      "n_samples": 24785,
+      "class_accuracy": 0.9573532378454711,
+      "off1_accuracy": 0.9944321161993142,
+      "mae_class_index": 0.049142626588662496,
+      "average_precision": 0.9615949432274504,
+      "alert": {
+        "tp": 699,
+        "fp": 66,
+        "tn": 23960,
+        "fn": 60,
+        "precision": 0.9137254901960784,
+        "pod": 0.9209486166007905,
+        "recall": 0.9209486166007905,
+        "f1": 0.9173228346456694,
+        "fpr": 0.0027470240572712895,
+        "far": 0.08627450980392157,
+        "miss_rate": 0.07905138339920949,
+        "accuracy": 0.9949162800080694
+      },
+      "persistence_baseline": {
+        "tp": 652,
+        "fp": 0,
+        "tn": 24026,
+        "fn": 107,
+        "precision": 1.0,
+        "pod": 0.8590250329380764,
+        "recall": 0.8590250329380764,
+        "f1": 0.9241672572643516,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.14097496706192358,
+        "accuracy": 0.9956828727052652
+      },
+      "anticipatory_positive": {
+        "n": 107,
+        "recall": 0.4392523364485981
+      },
+      "event_macro": {
+        "precision": 0.5724737974305946,
+        "pod": 0.5838051026570049,
+        "f1": 0.5751251132983478,
+        "fpr": 0.006889704771370293,
+        "far": 0.031692869236072,
+        "miss_rate": 0.04119489734299517,
+        "accuracy": 0.9943455141860005
+      },
+      "event_any_station": {
+        "tp": 29,
+        "fp": 0,
+        "tn": 18,
+        "fn": 1,
+        "precision": 1.0,
+        "pod": 0.9666666666666667,
+        "recall": 0.9666666666666667,
+        "f1": 0.983050847457627,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.03333333333333333,
+        "accuracy": 0.9791666666666666
+      },
+      "retrospective_positive_lead": {
+        "n": 47,
+        "min": 1,
+        "q1": 4.0,
+        "median": 6.0,
+        "q3": 10.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.8723404255319149,
+        "frac_ge_5": 0.6595744680851063,
+        "frac_ge_10": 0.2978723404255319
+      }
+    }
+  }
+]
+===== END EW40 =====
+
+===== BEGIN EW15 =====
+
+===== BEGIN EW25 =====
+[train-all] device=cuda; records=503402; windows=(25,); parallel_windows=1
+[train-all] device=cuda; records=503402; windows=(15,); parallel_windows=1
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/nn/modules/transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/nn/modules/transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+[EW25] start training on cuda; train=401290 val=51419
+[EW15] start training on cuda; train=401281 val=51396
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:224: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+[EW25] epoch 01/30 loss=0.5204 val_AP=0.8112 thr=0.664 P=0.924 POD=0.654 F1=0.766
+[EW15] epoch 01/30 loss=0.7214 val_AP=0.6342 thr=0.679 P=0.902 POD=0.473 F1=0.621
+[EW25] epoch 02/30 loss=0.4355 val_AP=0.8113 thr=0.935 P=0.902 POD=0.664 F1=0.765
+[EW15] epoch 02/30 loss=0.6731 val_AP=0.6386 thr=0.836 P=0.904 POD=0.484 F1=0.631
+[EW25] epoch 03/30 loss=0.4231 val_AP=0.8091 thr=0.615 P=0.901 POD=0.655 F1=0.758
+[EW15] epoch 03/30 loss=0.6613 val_AP=0.6387 thr=0.528 P=0.912 POD=0.478 F1=0.628
+[EW15] epoch 04/30 loss=0.6456 val_AP=0.6351 thr=0.790 P=0.901 POD=0.482 F1=0.628
+[EW25] epoch 04/30 loss=0.4142 val_AP=0.8131 thr=0.921 P=0.900 POD=0.666 F1=0.766
+[EW15] epoch 05/30 loss=0.6301 val_AP=0.6375 thr=0.794 P=0.900 POD=0.482 F1=0.628
+[EW25] epoch 05/30 loss=0.4022 val_AP=0.8111 thr=0.875 P=0.900 POD=0.666 F1=0.765
+[EW15] epoch 06/30 loss=0.6166 val_AP=0.6421 thr=0.854 P=0.900 POD=0.484 F1=0.630
+[EW25] epoch 06/30 loss=0.3960 val_AP=0.8114 thr=0.930 P=0.900 POD=0.665 F1=0.765
+[EW15] epoch 07/30 loss=0.6055 val_AP=0.6390 thr=0.884 P=0.907 POD=0.484 F1=0.631
+[EW25] epoch 07/30 loss=0.3905 val_AP=0.8100 thr=0.852 P=0.903 POD=0.664 F1=0.765
+[EW15] epoch 08/30 loss=0.5965 val_AP=0.6397 thr=0.862 P=0.901 POD=0.483 F1=0.629
+[EW25] epoch 08/30 loss=0.3864 val_AP=0.7976 thr=0.910 P=0.945 POD=0.619 F1=0.748
+[EW15] epoch 09/30 loss=0.5889 val_AP=0.6414 thr=0.874 P=0.905 POD=0.481 F1=0.628
+[EW25] epoch 09/30 loss=0.3847 val_AP=0.8135 thr=0.716 P=0.901 POD=0.663 F1=0.764
+[EW15] epoch 10/30 loss=0.5856 val_AP=0.6416 thr=0.800 P=0.904 POD=0.484 F1=0.631
+[EW25] epoch 10/30 loss=0.3836 val_AP=0.8125 thr=0.782 P=0.907 POD=0.664 F1=0.767
+[EW15] epoch 11/30 loss=0.5822 val_AP=0.6450 thr=0.901 P=0.902 POD=0.485 F1=0.631
+[EW25] epoch 11/30 loss=0.3788 val_AP=0.8104 thr=0.949 P=0.901 POD=0.667 F1=0.766
+[EW15] epoch 12/30 loss=0.5784 val_AP=0.6467 thr=0.885 P=0.902 POD=0.485 F1=0.631
+[EW25] epoch 12/30 loss=0.3761 val_AP=0.8107 thr=0.923 P=0.901 POD=0.663 F1=0.764
+[EW15] epoch 13/30 loss=0.5771 val_AP=0.6413 thr=0.861 P=0.921 POD=0.474 F1=0.626
+[EW25] epoch 13/30 loss=0.3747 val_AP=0.8096 thr=0.824 P=0.920 POD=0.659 F1=0.768
+[EW15] epoch 14/30 loss=0.5763 val_AP=0.6417 thr=0.861 P=0.902 POD=0.485 F1=0.631
+[EW25] epoch 14/30 loss=0.3751 val_AP=0.8110 thr=0.913 P=0.901 POD=0.664 F1=0.765
+[EW15] epoch 15/30 loss=0.5754 val_AP=0.6443 thr=0.817 P=0.904 POD=0.485 F1=0.632
+[EW25] epoch 15/30 loss=0.3761 val_AP=0.8149 thr=0.916 P=0.902 POD=0.667 F1=0.767
+[EW15] epoch 16/30 loss=0.5748 val_AP=0.6436 thr=0.816 P=0.909 POD=0.481 F1=0.629
+[EW25] epoch 16/30 loss=0.3729 val_AP=0.8096 thr=0.835 P=0.922 POD=0.654 F1=0.765
+[EW15] epoch 17/30 loss=0.5744 val_AP=0.6453 thr=0.917 P=0.906 POD=0.488 F1=0.634
+[EW25] epoch 17/30 loss=0.3725 val_AP=0.8130 thr=0.817 P=0.922 POD=0.657 F1=0.767
+[EW15] epoch 18/30 loss=0.5736 val_AP=0.6470 thr=0.891 P=0.902 POD=0.485 F1=0.631
+[EW25] epoch 18/30 loss=0.3727 val_AP=0.8135 thr=0.870 P=0.904 POD=0.666 F1=0.767
+[EW15] epoch 19/30 loss=0.5735 val_AP=0.6480 thr=0.917 P=0.902 POD=0.487 F1=0.632
+[EW25] epoch 19/30 loss=0.3763 val_AP=0.8091 thr=0.866 P=0.901 POD=0.667 F1=0.766
+[EW25] epoch 20/30 loss=0.3751 val_AP=0.8115 thr=0.852 P=0.904 POD=0.662 F1=0.764
+[EW15] epoch 20/30 loss=0.5732 val_AP=0.6483 thr=0.887 P=0.901 POD=0.485 F1=0.630
+[EW25] epoch 21/30 loss=0.3814 val_AP=0.8101 thr=0.832 P=0.901 POD=0.663 F1=0.764
+[EW25] early stopping at epoch 21
+[EW25] finished best_epoch=15 thr=0.936 test_F1=0.882
+[
+  {
+    "window": 25,
+    "best_epoch": 15,
+    "threshold": 0.9360933899879456,
+    "validation": {
+      "window": 25,
+      "threshold": 0.9360933899879456,
+      "n_samples": 51419,
+      "class_accuracy": 0.8644275462377721,
+      "off1_accuracy": 0.9611038721095315,
+      "mae_class_index": 0.18143098854509035,
+      "average_precision": 0.8149280681692789,
+      "alert": {
+        "tp": 1598,
+        "fp": 146,
+        "tn": 48853,
+        "fn": 822,
+        "precision": 0.9162844036697247,
+        "pod": 0.6603305785123967,
+        "recall": 0.6603305785123967,
+        "f1": 0.7675312199807877,
+        "fpr": 0.002979652645972367,
+        "far": 0.08371559633027523,
+        "miss_rate": 0.3396694214876033,
+        "accuracy": 0.9811742741010132
+      },
+      "persistence_baseline": {
+        "tp": 1384,
+        "fp": 0,
+        "tn": 48999,
+        "fn": 1036,
+        "precision": 1.0,
+        "pod": 0.571900826446281,
+        "recall": 0.571900826446281,
+        "f1": 0.7276550998948476,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.428099173553719,
+        "accuracy": 0.9798518057527373
+      },
+      "anticipatory_positive": {
+        "n": 1036,
+        "recall": 0.20656370656370657
+      },
+      "event_macro": {
+        "precision": 0.6233904560401353,
+        "pod": 0.5870668273755726,
+        "f1": 0.5938993827701495,
+        "fpr": 0.004204336009583554,
+        "far": 0.05702191509388528,
+        "miss_rate": 0.12427337880999438,
+        "accuracy": 0.9797979501220678
+      },
+      "event_any_station": {
+        "tp": 64,
+        "fp": 2,
+        "tn": 26,
+        "fn": 5,
+        "precision": 0.9696969696969697,
+        "pod": 0.927536231884058,
+        "recall": 0.927536231884058,
+        "f1": 0.9481481481481481,
+        "fpr": 0.07142857142857142,
+        "far": 0.030303030303030304,
+        "miss_rate": 0.07246376811594203,
+        "accuracy": 0.9278350515463918
+      },
+      "retrospective_positive_lead": {
+        "n": 214,
+        "min": 1,
+        "q1": 4.25,
+        "median": 9.0,
+        "q3": 11.75,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.8551401869158879,
+        "frac_ge_5": 0.7476635514018691,
+        "frac_ge_10": 0.43457943925233644
+      }
+    },
+    "calibration": {
+      "window": 25,
+      "threshold": 0.9360933899879456,
+      "n_samples": 25278,
+      "class_accuracy": 0.9113458343223356,
+      "off1_accuracy": 0.979310071999367,
+      "mae_class_index": 0.11239022074531213,
+      "average_precision": 0.8515333572459959,
+      "alert": {
+        "tp": 594,
+        "fp": 66,
+        "tn": 24402,
+        "fn": 216,
+        "precision": 0.9,
+        "pod": 0.7333333333333333,
+        "recall": 0.7333333333333333,
+        "f1": 0.8081632653061224,
+        "fpr": 0.002697400686611084,
+        "far": 0.1,
+        "miss_rate": 0.26666666666666666,
+        "accuracy": 0.9888440541182055
+      },
+      "persistence_baseline": {
+        "tp": 492,
+        "fp": 0,
+        "tn": 24468,
+        "fn": 318,
+        "precision": 1.0,
+        "pod": 0.6074074074074074,
+        "recall": 0.6074074074074074,
+        "f1": 0.7557603686635944,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.3925925925925926,
+        "accuracy": 0.9874198908141467
+      },
+      "anticipatory_positive": {
+        "n": 318,
+        "recall": 0.32075471698113206
+      },
+      "event_macro": {
+        "precision": 0.530267649017649,
+        "pod": 0.5203994200622477,
+        "f1": 0.5174750232326618,
+        "fpr": 0.0035686742830221383,
+        "far": 0.07389901764901764,
+        "miss_rate": 0.08376724660441896,
+        "accuracy": 0.988975380664246
+      },
+      "event_any_station": {
+        "tp": 27,
+        "fp": 2,
+        "tn": 17,
+        "fn": 2,
+        "precision": 0.9310344827586207,
+        "pod": 0.9310344827586207,
+        "recall": 0.9310344827586207,
+        "f1": 0.9310344827586207,
+        "fpr": 0.10526315789473684,
+        "far": 0.06896551724137931,
+        "miss_rate": 0.06896551724137931,
+        "accuracy": 0.9166666666666666
+      },
+      "retrospective_positive_lead": {
+        "n": 102,
+        "min": 1,
+        "q1": 4.25,
+        "median": 10.0,
+        "q3": 12.75,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.8921568627450981,
+        "frac_ge_5": 0.7450980392156863,
+        "frac_ge_10": 0.5490196078431373
+      }
+    },
+    "test": {
+      "window": 25,
+      "threshold": 0.9360933899879456,
+      "n_samples": 24774,
+      "class_accuracy": 0.9046984742068297,
+      "off1_accuracy": 0.9839751352224106,
+      "mae_class_index": 0.11512069104706547,
+      "average_precision": 0.8935710173972361,
+      "alert": {
+        "tp": 619,
+        "fp": 26,
+        "tn": 23989,
+        "fn": 140,
+        "precision": 0.9596899224806201,
+        "pod": 0.8155467720685112,
+        "recall": 0.8155467720685112,
+        "f1": 0.8817663817663818,
+        "fpr": 0.0010826566729127628,
+        "far": 0.040310077519379844,
+        "miss_rate": 0.1844532279314888,
+        "accuracy": 0.9932994268184386
+      },
+      "persistence_baseline": {
+        "tp": 478,
+        "fp": 0,
+        "tn": 24015,
+        "fn": 281,
+        "precision": 1.0,
+        "pod": 0.6297760210803689,
+        "recall": 0.6297760210803689,
+        "f1": 0.7728375101050929,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.3702239789196311,
+        "accuracy": 0.9886574634697667
+      },
+      "anticipatory_positive": {
+        "n": 281,
+        "recall": 0.501779359430605
+      },
+      "event_macro": {
+        "precision": 0.5746856886052036,
+        "pod": 0.5733489916579914,
+        "f1": 0.569805656984744,
+        "fpr": 0.0018391966326761593,
+        "far": 0.029480978061463037,
+        "miss_rate": 0.051651008342008704,
+        "accuracy": 0.9924964839414859
+      },
+      "event_any_station": {
+        "tp": 29,
+        "fp": 0,
+        "tn": 18,
+        "fn": 1,
+        "precision": 1.0,
+        "pod": 0.9666666666666667,
+        "recall": 0.9666666666666667,
+        "f1": 0.983050847457627,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.03333333333333333,
+        "accuracy": 0.9791666666666666
+      },
+      "retrospective_positive_lead": {
+        "n": 141,
+        "min": 1,
+        "q1": 5.0,
+        "median": 9.0,
+        "q3": 12.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.9148936170212766,
+        "frac_ge_5": 0.7943262411347518,
+        "frac_ge_10": 0.4326241134751773
+      }
+    }
+  }
+]
+===== END EW25 =====
+[EW15] epoch 21/30 loss=0.5730 val_AP=0.6485 thr=0.904 P=0.911 POD=0.484 F1=0.632
+[EW15] epoch 22/30 loss=0.5731 val_AP=0.6482 thr=0.935 P=0.913 POD=0.484 F1=0.633
+[EW15] epoch 23/30 loss=0.5731 val_AP=0.6461 thr=0.916 P=0.918 POD=0.484 F1=0.634
+[EW15] epoch 24/30 loss=0.5734 val_AP=0.6447 thr=0.884 P=0.924 POD=0.482 F1=0.633
+[EW15] epoch 25/30 loss=0.5726 val_AP=0.6432 thr=0.875 P=0.921 POD=0.482 F1=0.633
+[EW15] epoch 26/30 loss=0.5733 val_AP=0.6467 thr=0.886 P=0.915 POD=0.484 F1=0.633
+[EW15] epoch 27/30 loss=0.5728 val_AP=0.6464 thr=0.879 P=0.917 POD=0.484 F1=0.634
+[EW15] early stopping at epoch 27
+[EW15] finished best_epoch=21 thr=0.891 test_F1=0.652
+[
+  {
+    "window": 15,
+    "best_epoch": 21,
+    "threshold": 0.8906031250953674,
+    "validation": {
+      "window": 15,
+      "threshold": 0.8906031250953674,
+      "n_samples": 51396,
+      "class_accuracy": 0.805237761693517,
+      "off1_accuracy": 0.9201883415051755,
+      "mae_class_index": 0.29451708304148183,
+      "average_precision": 0.648518435664385,
+      "alert": {
+        "tp": 1172,
+        "fp": 132,
+        "tn": 48845,
+        "fn": 1247,
+        "precision": 0.8987730061349694,
+        "pod": 0.48449772633319554,
+        "recall": 0.48449772633319554,
+        "f1": 0.6295997851195273,
+        "fpr": 0.002695142617963534,
+        "far": 0.10122699386503067,
+        "miss_rate": 0.5155022736668045,
+        "accuracy": 0.9731691182193167
+      },
+      "persistence_baseline": {
+        "tp": 864,
+        "fp": 0,
+        "tn": 48977,
+        "fn": 1555,
+        "precision": 1.0,
+        "pod": 0.35717238528317485,
+        "recall": 0.35717238528317485,
+        "f1": 0.5263478525738653,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.6428276147168251,
+        "accuracy": 0.9697447272161258
+      },
+      "anticipatory_positive": {
+        "n": 1555,
+        "recall": 0.19807073954983923
+      },
+      "event_macro": {
+        "precision": 0.5527013312286945,
+        "pod": 0.5321682717596278,
+        "f1": 0.5031776886412301,
+        "fpr": 0.0028173377552006035,
+        "far": 0.1277110399053262,
+        "miss_rate": 0.17917193442593923,
+        "accuracy": 0.9715880900605941
+      },
+      "event_any_station": {
+        "tp": 64,
+        "fp": 2,
+        "tn": 26,
+        "fn": 5,
+        "precision": 0.9696969696969697,
+        "pod": 0.927536231884058,
+        "recall": 0.927536231884058,
+        "f1": 0.9481481481481481,
+        "fpr": 0.07142857142857142,
+        "far": 0.030303030303030304,
+        "miss_rate": 0.07246376811594203,
+        "accuracy": 0.9278350515463918
+      },
+      "retrospective_positive_lead": {
+        "n": 308,
+        "min": 1,
+        "q1": 2.0,
+        "median": 4.0,
+        "q3": 6.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.6493506493506493,
+        "frac_ge_5": 0.39935064935064934,
+        "frac_ge_10": 0.06818181818181818
+      }
+    },
+    "calibration": {
+      "window": 15,
+      "threshold": 0.8906031250953674,
+      "n_samples": 25277,
+      "class_accuracy": 0.8671519563239308,
+      "off1_accuracy": 0.9521303952209519,
+      "mae_class_index": 0.19361474858567077,
+      "average_precision": 0.59512160318105,
+      "alert": {
+        "tp": 427,
+        "fp": 45,
+        "tn": 24422,
+        "fn": 383,
+        "precision": 0.9046610169491526,
+        "pod": 0.5271604938271605,
+        "recall": 0.5271604938271605,
+        "f1": 0.6661466458658346,
+        "fpr": 0.0018392119998365145,
+        "far": 0.09533898305084745,
+        "miss_rate": 0.4728395061728395,
+        "accuracy": 0.9830676108715433
+      },
+      "persistence_baseline": {
+        "tp": 368,
+        "fp": 0,
+        "tn": 24467,
+        "fn": 442,
+        "precision": 1.0,
+        "pod": 0.454320987654321,
+        "recall": 0.454320987654321,
+        "f1": 0.6247877758913413,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.5456790123456791,
+        "accuracy": 0.9825137476757526
+      },
+      "anticipatory_positive": {
+        "n": 442,
+        "recall": 0.1334841628959276
+      },
+      "event_macro": {
+        "precision": 0.4874135726790548,
+        "pod": 0.482344549063683,
+        "f1": 0.46591499579872137,
+        "fpr": 0.0020022881493358424,
+        "far": 0.09591976065427849,
+        "miss_rate": 0.12182211760298371,
+        "accuracy": 0.9832558102842449
+      },
+      "event_any_station": {
+        "tp": 27,
+        "fp": 1,
+        "tn": 18,
+        "fn": 2,
+        "precision": 0.9642857142857143,
+        "pod": 0.9310344827586207,
+        "recall": 0.9310344827586207,
+        "f1": 0.9473684210526316,
+        "fpr": 0.05263157894736842,
+        "far": 0.03571428571428571,
+        "miss_rate": 0.06896551724137931,
+        "accuracy": 0.9375
+      },
+      "retrospective_positive_lead": {
+        "n": 59,
+        "min": 1,
+        "q1": 2.0,
+        "median": 4.0,
+        "q3": 6.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.6101694915254238,
+        "frac_ge_5": 0.3728813559322034,
+        "frac_ge_10": 0.03389830508474576
+      }
+    },
+    "test": {
+      "window": 15,
+      "threshold": 0.8906031250953674,
+      "n_samples": 24771,
+      "class_accuracy": 0.8645997335594041,
+      "off1_accuracy": 0.9657260506237132,
+      "mae_class_index": 0.18683137539865166,
+      "average_precision": 0.6861770761914664,
+      "alert": {
+        "tp": 393,
+        "fp": 54,
+        "tn": 23958,
+        "fn": 366,
+        "precision": 0.8791946308724832,
+        "pod": 0.5177865612648221,
+        "recall": 0.5177865612648221,
+        "f1": 0.6517412935323382,
+        "fpr": 0.0022488755622188904,
+        "far": 0.12080536912751678,
+        "miss_rate": 0.48221343873517786,
+        "accuracy": 0.9830446893544871
+      },
+      "persistence_baseline": {
+        "tp": 349,
+        "fp": 0,
+        "tn": 24012,
+        "fn": 410,
+        "precision": 1.0,
+        "pod": 0.4598155467720685,
+        "recall": 0.4598155467720685,
+        "f1": 0.6299638989169676,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.5401844532279315,
+        "accuracy": 0.9834483872269993
+      },
+      "anticipatory_positive": {
+        "n": 410,
+        "recall": 0.1073170731707317
+      },
+      "event_macro": {
+        "precision": 0.48128607317115374,
+        "pod": 0.4991054095397421,
+        "f1": 0.4737650041722061,
+        "fpr": 0.0021586240276884635,
+        "far": 0.12288059349551285,
+        "miss_rate": 0.1258945904602579,
+        "accuracy": 0.9815532392626819
+      },
+      "event_any_station": {
+        "tp": 28,
+        "fp": 1,
+        "tn": 17,
+        "fn": 2,
+        "precision": 0.9655172413793104,
+        "pod": 0.9333333333333333,
+        "recall": 0.9333333333333333,
+        "f1": 0.9491525423728815,
+        "fpr": 0.05555555555555555,
+        "far": 0.034482758620689655,
+        "miss_rate": 0.06666666666666667,
+        "accuracy": 0.9375
+      },
+      "retrospective_positive_lead": {
+        "n": 44,
+        "min": 1,
+        "q1": 1.0,
+        "median": 2.0,
+        "q3": 4.25,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.3409090909090909,
+        "frac_ge_5": 0.25,
+        "frac_ge_10": 0.022727272727272728
+      }
+    }
+  }
+]
+===== END EW15 =====
+
+===== BEGIN EW10 =====
+
+===== BEGIN EW15 =====
+
+===== BEGIN EW20 =====
+[train-all] device=cuda; records=426575; windows=(10,); parallel_windows=1
+[train-all] device=cuda; records=426575; windows=(15,); parallel_windows=1
+[train-all] device=cuda; records=426575; windows=(20,); parallel_windows=1
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/nn/modules/transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/nn/modules/transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/nn/modules/transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+[EW10] start training on cuda; train=350314 val=37821
+[EW15] start training on cuda; train=350287 val=37843
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:224: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+[EW20] start training on cuda; train=350270 val=37844
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:224: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+[EW10] epoch 01/30 loss=0.7703 val_AP=0.3505 thr=0.984 P=0.906 POD=0.176 F1=0.295
+[EW20] epoch 01/30 loss=0.5893 val_AP=0.6473 thr=0.993 P=0.904 POD=0.537 F1=0.674
+[EW15] epoch 01/30 loss=0.6802 val_AP=0.4823 thr=0.962 P=0.908 POD=0.364 F1=0.520
+[EW20] epoch 02/30 loss=0.5248 val_AP=0.6509 thr=0.595 P=0.905 POD=0.558 F1=0.690
+[EW10] epoch 02/30 loss=0.7173 val_AP=0.3598 thr=0.992 P=0.902 POD=0.214 F1=0.346
+[EW15] epoch 02/30 loss=0.6261 val_AP=0.5026 thr=0.968 P=0.902 POD=0.361 F1=0.515
+[EW20] epoch 03/30 loss=0.5119 val_AP=0.6500 thr=0.661 P=0.958 POD=0.548 F1=0.697
+[EW10] epoch 03/30 loss=0.7100 val_AP=0.3650 thr=0.989 P=0.937 POD=0.187 F1=0.312
+[EW15] epoch 03/30 loss=0.6149 val_AP=0.5004 thr=0.796 P=0.907 POD=0.366 F1=0.522
+[EW20] epoch 04/30 loss=0.5028 val_AP=0.6529 thr=0.788 P=0.901 POD=0.563 F1=0.693
+[EW10] epoch 04/30 loss=0.6929 val_AP=0.3656 thr=0.920 P=0.905 POD=0.217 F1=0.350
+[EW15] epoch 04/30 loss=0.6019 val_AP=0.5030 thr=0.797 P=0.901 POD=0.376 F1=0.531
+[EW20] epoch 05/30 loss=0.4909 val_AP=0.6538 thr=0.626 P=0.954 POD=0.545 F1=0.694
+[EW10] epoch 05/30 loss=0.6787 val_AP=0.3596 thr=0.995 P=0.909 POD=0.202 F1=0.331
+[EW15] epoch 05/30 loss=0.5886 val_AP=0.5003 thr=0.908 P=0.902 POD=0.371 F1=0.526
+[EW20] epoch 06/30 loss=0.4827 val_AP=0.6516 thr=0.827 P=0.938 POD=0.553 F1=0.696
+[EW10] epoch 06/30 loss=0.6652 val_AP=0.3656 thr=0.931 P=0.905 POD=0.206 F1=0.335
+[EW15] epoch 06/30 loss=0.5792 val_AP=0.5002 thr=0.874 P=0.905 POD=0.370 F1=0.526
+[EW20] epoch 07/30 loss=0.4764 val_AP=0.6543 thr=0.902 P=0.900 POD=0.563 F1=0.693
+[EW10] epoch 07/30 loss=0.6545 val_AP=0.3669 thr=0.985 P=0.905 POD=0.217 F1=0.350
+[EW15] epoch 07/30 loss=0.5701 val_AP=0.5028 thr=0.708 P=0.900 POD=0.377 F1=0.531
+[EW20] epoch 08/30 loss=0.4705 val_AP=0.6517 thr=0.763 P=0.914 POD=0.559 F1=0.694
+[EW10] epoch 08/30 loss=0.6443 val_AP=0.3589 thr=0.979 P=0.924 POD=0.208 F1=0.339
+[EW15] epoch 08/30 loss=0.5623 val_AP=0.5050 thr=0.938 P=0.910 POD=0.371 F1=0.527
+[EW20] epoch 09/30 loss=0.4670 val_AP=0.6527 thr=0.883 P=0.939 POD=0.554 F1=0.697
+[EW10] epoch 09/30 loss=0.6358 val_AP=0.3678 thr=0.982 P=0.935 POD=0.203 F1=0.333
+[EW15] epoch 09/30 loss=0.5560 val_AP=0.5042 thr=0.932 P=0.901 POD=0.373 F1=0.528
+[EW20] epoch 10/30 loss=0.4639 val_AP=0.6526 thr=0.843 P=0.905 POD=0.559 F1=0.692
+[EW10] epoch 10/30 loss=0.6301 val_AP=0.3681 thr=0.966 P=0.927 POD=0.212 F1=0.345
+[EW15] epoch 10/30 loss=0.5513 val_AP=0.5045 thr=0.858 P=0.902 POD=0.376 F1=0.530
+[EW20] epoch 11/30 loss=0.4605 val_AP=0.6510 thr=0.752 P=0.957 POD=0.548 F1=0.697
+[EW10] epoch 11/30 loss=0.6257 val_AP=0.3662 thr=0.982 P=0.908 POD=0.213 F1=0.345
+[EW15] epoch 11/30 loss=0.5488 val_AP=0.5051 thr=0.919 P=0.902 POD=0.377 F1=0.531
+[EW20] epoch 12/30 loss=0.4576 val_AP=0.6541 thr=0.900 P=0.903 POD=0.564 F1=0.694
+[EW15] epoch 12/30 loss=0.5433 val_AP=0.5056 thr=0.899 P=0.900 POD=0.379 F1=0.533
+[EW10] epoch 12/30 loss=0.6217 val_AP=0.3685 thr=0.948 P=0.919 POD=0.212 F1=0.345
+[EW20] epoch 13/30 loss=0.4548 val_AP=0.6549 thr=0.833 P=0.901 POD=0.566 F1=0.695
+[EW15] epoch 13/30 loss=0.5427 val_AP=0.5049 thr=0.898 P=0.905 POD=0.375 F1=0.530
+[EW10] epoch 13/30 loss=0.6204 val_AP=0.3672 thr=0.969 P=0.925 POD=0.213 F1=0.346
+[EW20] epoch 14/30 loss=0.4535 val_AP=0.6529 thr=0.832 P=0.912 POD=0.561 F1=0.695
+[EW15] epoch 14/30 loss=0.5398 val_AP=0.5045 thr=0.925 P=0.901 POD=0.376 F1=0.530
+[EW10] epoch 14/30 loss=0.6194 val_AP=0.3693 thr=0.968 P=0.916 POD=0.213 F1=0.346
+[EW20] epoch 15/30 loss=0.4530 val_AP=0.6463 thr=0.807 P=0.911 POD=0.542 F1=0.680
+[EW15] epoch 15/30 loss=0.5384 val_AP=0.5081 thr=0.910 P=0.900 POD=0.378 F1=0.532
+[EW10] epoch 15/30 loss=0.6185 val_AP=0.3696 thr=0.979 P=0.905 POD=0.217 F1=0.350
+[EW20] epoch 16/30 loss=0.4515 val_AP=0.6528 thr=0.799 P=0.919 POD=0.556 F1=0.693
+[EW15] epoch 16/30 loss=0.5374 val_AP=0.4995 thr=0.832 P=0.916 POD=0.369 F1=0.527
+[EW10] epoch 16/30 loss=0.6183 val_AP=0.3693 thr=0.979 P=0.918 POD=0.213 F1=0.346
+[EW20] epoch 17/30 loss=0.4507 val_AP=0.6493 thr=0.836 P=0.952 POD=0.546 F1=0.694
+[EW15] epoch 17/30 loss=0.5373 val_AP=0.4984 thr=0.904 P=0.900 POD=0.372 F1=0.526
+[EW10] epoch 17/30 loss=0.6179 val_AP=0.3652 thr=0.981 P=0.902 POD=0.203 F1=0.332
+[EW20] epoch 18/30 loss=0.4493 val_AP=0.6532 thr=0.801 P=0.931 POD=0.555 F1=0.696
+[EW15] epoch 18/30 loss=0.5353 val_AP=0.5035 thr=0.961 P=0.911 POD=0.365 F1=0.522
+[EW10] epoch 18/30 loss=0.6178 val_AP=0.3637 thr=0.972 P=0.903 POD=0.198 F1=0.324
+[EW20] epoch 19/30 loss=0.4494 val_AP=0.6524 thr=0.852 P=0.909 POD=0.559 F1=0.693
+[EW20] early stopping at epoch 19
+[EW20] finished best_epoch=13 thr=0.940 test_F1=0.740
+[
+  {
+    "window": 20,
+    "best_epoch": 13,
+    "threshold": 0.9403513073921204,
+    "validation": {
+      "window": 20,
+      "threshold": 0.9403513073921204,
+      "n_samples": 37844,
+      "class_accuracy": 0.8329986259380615,
+      "off1_accuracy": 0.9448525525842935,
+      "mae_class_index": 0.24537575309163936,
+      "average_precision": 0.6549333330779359,
+      "alert": {
+        "tp": 1094,
+        "fp": 64,
+        "tn": 35796,
+        "fn": 890,
+        "precision": 0.9447322970639033,
+        "pod": 0.5514112903225806,
+        "recall": 0.5514112903225806,
+        "f1": 0.6963717377466582,
+        "fpr": 0.0017847183491355272,
+        "far": 0.055267702936096716,
+        "miss_rate": 0.4485887096774194,
+        "accuracy": 0.9747912482824226
+      },
+      "persistence_baseline": {
+        "tp": 934,
+        "fp": 0,
+        "tn": 35860,
+        "fn": 1050,
+        "precision": 1.0,
+        "pod": 0.47076612903225806,
+        "recall": 0.47076612903225806,
+        "f1": 0.6401644962302947,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.5292338709677419,
+        "accuracy": 0.9722545185498361
+      },
+      "anticipatory_positive": {
+        "n": 1050,
+        "recall": 0.1523809523809524
+      },
+      "event_macro": {
+        "precision": 0.5907773524704941,
+        "pod": 0.5377502053837164,
+        "f1": 0.5459300725898785,
+        "fpr": 0.002019100562596963,
+        "far": 0.06675689410484831,
+        "miss_rate": 0.13348267132861238,
+        "accuracy": 0.9744475030959858
+      },
+      "event_any_station": {
+        "tp": 46,
+        "fp": 2,
+        "tn": 22,
+        "fn": 3,
+        "precision": 0.9583333333333334,
+        "pod": 0.9387755102040817,
+        "recall": 0.9387755102040817,
+        "f1": 0.9484536082474228,
+        "fpr": 0.08333333333333333,
+        "far": 0.041666666666666664,
+        "miss_rate": 0.061224489795918366,
+        "accuracy": 0.9315068493150684
+      },
+      "retrospective_positive_lead": {
+        "n": 160,
+        "min": 1,
+        "q1": 3.0,
+        "median": 8.0,
+        "q3": 11.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.775,
+        "frac_ge_5": 0.625,
+        "frac_ge_10": 0.35
+      }
+    },
+    "calibration": {
+      "window": 20,
+      "threshold": 0.9403513073921204,
+      "n_samples": 19088,
+      "class_accuracy": 0.8577116512992456,
+      "off1_accuracy": 0.9530071248952221,
+      "mae_class_index": 0.19467728415758592,
+      "average_precision": 0.7483659497426348,
+      "alert": {
+        "tp": 284,
+        "fp": 28,
+        "tn": 18620,
+        "fn": 156,
+        "precision": 0.9102564102564102,
+        "pod": 0.6454545454545455,
+        "recall": 0.6454545454545455,
+        "f1": 0.7553191489361704,
+        "fpr": 0.0015015015015015015,
+        "far": 0.08974358974358974,
+        "miss_rate": 0.35454545454545455,
+        "accuracy": 0.990360435875943
+      },
+      "persistence_baseline": {
+        "tp": 246,
+        "fp": 0,
+        "tn": 18648,
+        "fn": 194,
+        "precision": 1.0,
+        "pod": 0.5590909090909091,
+        "recall": 0.5590909090909091,
+        "f1": 0.717201166180758,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.4409090909090909,
+        "accuracy": 0.9898365465213746
+      },
+      "anticipatory_positive": {
+        "n": 194,
+        "recall": 0.1958762886597938
+      },
+      "event_macro": {
+        "precision": 0.5931182360622623,
+        "pod": 0.5656699892297719,
+        "f1": 0.5630083260178226,
+        "fpr": 0.0017356180180072326,
+        "far": 0.04577065282662657,
+        "miss_rate": 0.12877445521467262,
+        "accuracy": 0.9886945686837691
+      },
+      "event_any_station": {
+        "tp": 23,
+        "fp": 0,
+        "tn": 11,
+        "fn": 2,
+        "precision": 1.0,
+        "pod": 0.92,
+        "recall": 0.92,
+        "f1": 0.9583333333333334,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.08,
+        "accuracy": 0.9444444444444444
+      },
+      "retrospective_positive_lead": {
+        "n": 38,
+        "min": 2,
+        "q1": 5.0,
+        "median": 6.5,
+        "q3": 9.75,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.868421052631579,
+        "frac_ge_5": 0.7631578947368421,
+        "frac_ge_10": 0.2631578947368421
+      }
+    },
+    "test": {
+      "window": 20,
+      "threshold": 0.9403513073921204,
+      "n_samples": 18878,
+      "class_accuracy": 0.8729208602606209,
+      "off1_accuracy": 0.9589469223434686,
+      "mae_class_index": 0.18455344845852314,
+      "average_precision": 0.7825017159518088,
+      "alert": {
+        "tp": 513,
+        "fp": 14,
+        "tn": 18004,
+        "fn": 347,
+        "precision": 0.9734345351043643,
+        "pod": 0.5965116279069768,
+        "recall": 0.5965116279069768,
+        "f1": 0.7397260273972602,
+        "fpr": 0.000777000777000777,
+        "far": 0.026565464895635674,
+        "miss_rate": 0.40348837209302324,
+        "accuracy": 0.9808772115690222
+      },
+      "persistence_baseline": {
+        "tp": 405,
+        "fp": 0,
+        "tn": 18018,
+        "fn": 455,
+        "precision": 1.0,
+        "pod": 0.47093023255813954,
+        "recall": 0.47093023255813954,
+        "f1": 0.6403162055335969,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.5290697674418605,
+        "accuracy": 0.9758978705371332
+      },
+      "anticipatory_positive": {
+        "n": 455,
+        "recall": 0.23736263736263735
+      },
+      "event_macro": {
+        "precision": 0.6916853147671657,
+        "pod": 0.6763310829093743,
+        "f1": 0.674257588107292,
+        "fpr": 0.0008153054885643632,
+        "far": 0.030536907455056623,
+        "miss_rate": 0.045891139312848,
+        "accuracy": 0.9801819164584745
+      },
+      "event_any_station": {
+        "tp": 26,
+        "fp": 0,
+        "tn": 10,
+        "fn": 0,
+        "precision": 1.0,
+        "pod": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.0,
+        "accuracy": 1.0
+      },
+      "retrospective_positive_lead": {
+        "n": 108,
+        "min": 1,
+        "q1": 3.0,
+        "median": 5.0,
+        "q3": 9.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.7870370370370371,
+        "frac_ge_5": 0.5462962962962963,
+        "frac_ge_10": 0.19444444444444445
+      }
+    }
+  }
+]
+===== END EW20 =====
+
+===== BEGIN EW25 =====
+[train-all] device=cuda; records=426575; windows=(25,); parallel_windows=1
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/nn/modules/transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+[EW25] start training on cuda; train=350282 val=37844
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:224: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+[EW15] epoch 19/30 loss=0.5355 val_AP=0.5063 thr=0.949 P=0.909 POD=0.366 F1=0.522
+[EW10] epoch 19/30 loss=0.6221 val_AP=0.3690 thr=0.972 P=0.927 POD=0.210 F1=0.342
+[EW25] epoch 01/30 loss=0.4887 val_AP=0.7540 thr=0.726 P=0.906 POD=0.652 F1=0.758
+[EW15] epoch 20/30 loss=0.5352 val_AP=0.4993 thr=0.812 P=0.902 POD=0.375 F1=0.530
+[EW10] epoch 20/30 loss=0.6173 val_AP=0.3692 thr=0.971 P=0.906 POD=0.218 F1=0.352
+[EW25] epoch 02/30 loss=0.3975 val_AP=0.7554 thr=0.471 P=0.926 POD=0.646 F1=0.761
+[EW15] epoch 21/30 loss=0.5360 val_AP=0.5009 thr=0.880 P=0.903 POD=0.377 F1=0.531
+[EW15] early stopping at epoch 21
+[EW15] finished best_epoch=15 thr=0.898 test_F1=0.627
+[
+  {
+    "window": 15,
+    "best_epoch": 15,
+    "threshold": 0.8983082175254822,
+    "validation": {
+      "window": 15,
+      "threshold": 0.8983082175254822,
+      "n_samples": 37843,
+      "class_accuracy": 0.8042438495890918,
+      "off1_accuracy": 0.9247416959543376,
+      "mae_class_index": 0.30541976058980524,
+      "average_precision": 0.5080900203874711,
+      "alert": {
+        "tp": 756,
+        "fp": 87,
+        "tn": 35772,
+        "fn": 1228,
+        "precision": 0.896797153024911,
+        "pod": 0.3810483870967742,
+        "recall": 0.3810483870967742,
+        "f1": 0.5348425893172974,
+        "fpr": 0.002426169162553334,
+        "far": 0.10320284697508897,
+        "miss_rate": 0.6189516129032258,
+        "accuracy": 0.9652511693047592
+      },
+      "persistence_baseline": {
+        "tp": 624,
+        "fp": 0,
+        "tn": 35859,
+        "fn": 1360,
+        "precision": 1.0,
+        "pod": 0.31451612903225806,
+        "recall": 0.31451612903225806,
+        "f1": 0.4785276073619632,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.6854838709677419,
+        "accuracy": 0.9640620458208916
+      },
+      "anticipatory_positive": {
+        "n": 1360,
+        "recall": 0.09705882352941177
+      },
+      "event_macro": {
+        "precision": 0.5350841033442287,
+        "pod": 0.4809903913656708,
+        "f1": 0.46902889368746165,
+        "fpr": 0.0025781580406155453,
+        "far": 0.09505288295714111,
+        "miss_rate": 0.1902424853466579,
+        "accuracy": 0.9645607220236876
+      },
+      "event_any_station": {
+        "tp": 45,
+        "fp": 1,
+        "tn": 23,
+        "fn": 4,
+        "precision": 0.9782608695652174,
+        "pod": 0.9183673469387755,
+        "recall": 0.9183673469387755,
+        "f1": 0.9473684210526316,
+        "fpr": 0.041666666666666664,
+        "far": 0.021739130434782608,
+        "miss_rate": 0.08163265306122448,
+        "accuracy": 0.9315068493150684
+      },
+      "retrospective_positive_lead": {
+        "n": 132,
+        "min": 1,
+        "q1": 1.0,
+        "median": 3.0,
+        "q3": 5.25,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.5378787878787878,
+        "frac_ge_5": 0.3333333333333333,
+        "frac_ge_10": 0.03787878787878788
+      }
+    },
+    "calibration": {
+      "window": 15,
+      "threshold": 0.8983082175254822,
+      "n_samples": 19090,
+      "class_accuracy": 0.8363017286537454,
+      "off1_accuracy": 0.944054478784704,
+      "mae_class_index": 0.22771084337349398,
+      "average_precision": 0.656646633674136,
+      "alert": {
+        "tp": 230,
+        "fp": 24,
+        "tn": 18626,
+        "fn": 210,
+        "precision": 0.905511811023622,
+        "pod": 0.5227272727272727,
+        "recall": 0.5227272727272727,
+        "f1": 0.6628242074927954,
+        "fpr": 0.00128686327077748,
+        "far": 0.09448818897637795,
+        "miss_rate": 0.4772727272727273,
+        "accuracy": 0.9877422734415925
+      },
+      "persistence_baseline": {
+        "tp": 201,
+        "fp": 0,
+        "tn": 18650,
+        "fn": 239,
+        "precision": 1.0,
+        "pod": 0.45681818181818185,
+        "recall": 0.45681818181818185,
+        "f1": 0.6271450858034322,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.5431818181818182,
+        "accuracy": 0.9874803562074385
+      },
+      "anticipatory_positive": {
+        "n": 239,
+        "recall": 0.12133891213389121
+      },
+      "event_macro": {
+        "precision": 0.5633695390387767,
+        "pod": 0.49895202455890864,
+        "f1": 0.5030635299739524,
+        "fpr": 0.001310227172207321,
+        "far": 0.07551934985011209,
+        "miss_rate": 0.19549241988553584,
+        "accuracy": 0.9855838565022369
+      },
+      "event_any_station": {
+        "tp": 22,
+        "fp": 1,
+        "tn": 10,
+        "fn": 3,
+        "precision": 0.9565217391304348,
+        "pod": 0.88,
+        "recall": 0.88,
+        "f1": 0.9166666666666666,
+        "fpr": 0.09090909090909091,
+        "far": 0.043478260869565216,
+        "miss_rate": 0.12,
+        "accuracy": 0.8888888888888888
+      },
+      "retrospective_positive_lead": {
+        "n": 29,
+        "min": 1,
+        "q1": 2.0,
+        "median": 3.0,
+        "q3": 5.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.6206896551724138,
+        "frac_ge_5": 0.3103448275862069,
+        "frac_ge_10": 0.034482758620689655
+      }
+    },
+    "test": {
+      "window": 15,
+      "threshold": 0.8983082175254822,
+      "n_samples": 18883,
+      "class_accuracy": 0.8497060848382143,
+      "off1_accuracy": 0.9429116136207171,
+      "mae_class_index": 0.23460255256050416,
+      "average_precision": 0.6559405501288688,
+      "alert": {
+        "tp": 403,
+        "fp": 22,
+        "tn": 18001,
+        "fn": 457,
+        "precision": 0.9482352941176471,
+        "pod": 0.4686046511627907,
+        "recall": 0.4686046511627907,
+        "f1": 0.6272373540856031,
+        "fpr": 0.0012206624868223936,
+        "far": 0.05176470588235294,
+        "miss_rate": 0.5313953488372093,
+        "accuracy": 0.974633268018853
+      },
+      "persistence_baseline": {
+        "tp": 317,
+        "fp": 0,
+        "tn": 18023,
+        "fn": 543,
+        "precision": 1.0,
+        "pod": 0.3686046511627907,
+        "recall": 0.3686046511627907,
+        "f1": 0.5386576040781648,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.6313953488372093,
+        "accuracy": 0.9712439760631255
+      },
+      "anticipatory_positive": {
+        "n": 543,
+        "recall": 0.15837937384898712
+      },
+      "event_macro": {
+        "precision": 0.651541146761735,
+        "pod": 0.6534840092152656,
+        "f1": 0.6284767383344304,
+        "fpr": 0.0011674574725771927,
+        "far": 0.07068107546048724,
+        "miss_rate": 0.06873821300695654,
+        "accuracy": 0.9736835566598442
+      },
+      "event_any_station": {
+        "tp": 26,
+        "fp": 0,
+        "tn": 10,
+        "fn": 0,
+        "precision": 1.0,
+        "pod": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.0,
+        "accuracy": 1.0
+      },
+      "retrospective_positive_lead": {
+        "n": 86,
+        "min": 1,
+        "q1": 2.0,
+        "median": 4.0,
+        "q3": 6.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.6627906976744186,
+        "frac_ge_5": 0.46511627906976744,
+        "frac_ge_10": 0.046511627906976744
+      }
+    }
+  }
+]
+===== END EW15 =====
+
+===== BEGIN EW30 =====
+[train-all] device=cuda; records=426575; windows=(30,); parallel_windows=1
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/nn/modules/transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+[EW30] start training on cuda; train=350226 val=37844
+[EW10] epoch 21/30 loss=0.6169 val_AP=0.3694 thr=0.967 P=0.914 POD=0.213 F1=0.346
+[EW10] early stopping at epoch 21
+[EW10] finished best_epoch=15 thr=0.979 test_F1=0.459
+[
+  {
+    "window": 10,
+    "best_epoch": 15,
+    "threshold": 0.9793820381164551,
+    "validation": {
+      "window": 10,
+      "threshold": 0.9793820381164551,
+      "n_samples": 37821,
+      "class_accuracy": 0.7761561037518838,
+      "off1_accuracy": 0.9075381401866688,
+      "mae_class_index": 0.36175669601544114,
+      "average_precision": 0.36957163888882616,
+      "alert": {
+        "tp": 431,
+        "fp": 45,
+        "tn": 35792,
+        "fn": 1553,
+        "precision": 0.9054621848739496,
+        "pod": 0.21723790322580644,
+        "recall": 0.21723790322580644,
+        "f1": 0.35040650406504065,
+        "fpr": 0.0012556854647431425,
+        "far": 0.09453781512605042,
+        "miss_rate": 0.7827620967741935,
+        "accuracy": 0.9577483408688295
+      },
+      "persistence_baseline": {
+        "tp": 327,
+        "fp": 0,
+        "tn": 35837,
+        "fn": 1657,
+        "precision": 1.0,
+        "pod": 0.16481854838709678,
+        "recall": 0.16481854838709678,
+        "f1": 0.2829943747295543,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.8351814516129032,
+        "accuracy": 0.9561883609634859
+      },
+      "anticipatory_positive": {
+        "n": 1657,
+        "recall": 0.0627640313820157
+      },
+      "event_macro": {
+        "precision": 0.5061015954692405,
+        "pod": 0.3721031383155669,
+        "f1": 0.3916598516189889,
+        "fpr": 0.001366395606021429,
+        "far": 0.16513128124308837,
+        "miss_rate": 0.2991297383967619,
+        "accuracy": 0.9561491836952583
+      },
+      "event_any_station": {
+        "tp": 45,
+        "fp": 4,
+        "tn": 20,
+        "fn": 4,
+        "precision": 0.9183673469387755,
+        "pod": 0.9183673469387755,
+        "recall": 0.9183673469387755,
+        "f1": 0.9183673469387755,
+        "fpr": 0.16666666666666666,
+        "far": 0.08163265306122448,
+        "miss_rate": 0.08163265306122448,
+        "accuracy": 0.8904109589041096
+      },
+      "retrospective_positive_lead": {
+        "n": 104,
+        "min": 1,
+        "q1": 2.0,
+        "median": 4.0,
+        "q3": 6.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.6346153846153846,
+        "frac_ge_5": 0.4326923076923077,
+        "frac_ge_10": 0.019230769230769232
+      }
+    },
+    "calibration": {
+      "window": 10,
+      "threshold": 0.9793820381164551,
+      "n_samples": 19090,
+      "class_accuracy": 0.8160293347302252,
+      "off1_accuracy": 0.9339968569931901,
+      "mae_class_index": 0.26144578313253014,
+      "average_precision": 0.5431809289380205,
+      "alert": {
+        "tp": 156,
+        "fp": 16,
+        "tn": 18634,
+        "fn": 284,
+        "precision": 0.9069767441860465,
+        "pod": 0.35454545454545455,
+        "recall": 0.35454545454545455,
+        "f1": 0.5098039215686274,
+        "fpr": 0.0008579088471849866,
+        "far": 0.09302325581395349,
+        "miss_rate": 0.6454545454545455,
+        "accuracy": 0.9842849659507595
+      },
+      "persistence_baseline": {
+        "tp": 116,
+        "fp": 0,
+        "tn": 18650,
+        "fn": 324,
+        "precision": 1.0,
+        "pod": 0.2636363636363636,
+        "recall": 0.2636363636363636,
+        "f1": 0.41726618705035967,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.7363636363636363,
+        "accuracy": 0.9830277632268203
+      },
+      "anticipatory_positive": {
+        "n": 324,
+        "recall": 0.12345679012345678
+      },
+      "event_macro": {
+        "precision": 0.4945461560044893,
+        "pod": 0.3466260853265329,
+        "f1": 0.3846328446352998,
+        "fpr": 0.0008200919965157052,
+        "far": 0.08878717732884399,
+        "miss_rate": 0.34781835911791154,
+        "accuracy": 0.9820406513055756
+      },
+      "event_any_station": {
+        "tp": 20,
+        "fp": 1,
+        "tn": 10,
+        "fn": 5,
+        "precision": 0.9523809523809523,
+        "pod": 0.8,
+        "recall": 0.8,
+        "f1": 0.8695652173913043,
+        "fpr": 0.09090909090909091,
+        "far": 0.047619047619047616,
+        "miss_rate": 0.2,
+        "accuracy": 0.8333333333333334
+      },
+      "retrospective_positive_lead": {
+        "n": 40,
+        "min": 1,
+        "q1": 1.0,
+        "median": 2.0,
+        "q3": 5.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.475,
+        "frac_ge_5": 0.3,
+        "frac_ge_10": 0.025
+      }
+    },
+    "test": {
+      "window": 10,
+      "threshold": 0.9793820381164551,
+      "n_samples": 18883,
+      "class_accuracy": 0.8268813218238628,
+      "off1_accuracy": 0.9312609225229042,
+      "mae_class_index": 0.27882222104538473,
+      "average_precision": 0.5168283274306609,
+      "alert": {
+        "tp": 261,
+        "fp": 17,
+        "tn": 18006,
+        "fn": 599,
+        "precision": 0.9388489208633094,
+        "pod": 0.30348837209302326,
+        "recall": 0.30348837209302326,
+        "f1": 0.45869947275922673,
+        "fpr": 0.0009432391943627586,
+        "far": 0.06115107913669065,
+        "miss_rate": 0.6965116279069767,
+        "accuracy": 0.967378064926124
+      },
+      "persistence_baseline": {
+        "tp": 213,
+        "fp": 0,
+        "tn": 18023,
+        "fn": 647,
+        "precision": 1.0,
+        "pod": 0.24767441860465117,
+        "recall": 0.24767441860465117,
+        "f1": 0.397017707362535,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.7523255813953489,
+        "accuracy": 0.9657363766350686
+      },
+      "anticipatory_positive": {
+        "n": 647,
+        "recall": 0.07418856259659969
+      },
+      "event_macro": {
+        "precision": 0.5959740377632534,
+        "pod": 0.5320946857809437,
+        "f1": 0.5302822311963902,
+        "fpr": 0.0008727081261119545,
+        "far": 0.1262481844589688,
+        "miss_rate": 0.19012753644127858,
+        "accuracy": 0.9664879595493772
+      },
+      "event_any_station": {
+        "tp": 24,
+        "fp": 2,
+        "tn": 8,
+        "fn": 2,
+        "precision": 0.9230769230769231,
+        "pod": 0.9230769230769231,
+        "recall": 0.9230769230769231,
+        "f1": 0.9230769230769231,
+        "fpr": 0.2,
+        "far": 0.07692307692307693,
+        "miss_rate": 0.07692307692307693,
+        "accuracy": 0.8888888888888888
+      },
+      "retrospective_positive_lead": {
+        "n": 48,
+        "min": 1,
+        "q1": 2.0,
+        "median": 3.0,
+        "q3": 5.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.6458333333333334,
+        "frac_ge_5": 0.3125,
+        "frac_ge_10": 0.0
+      }
+    }
+  }
+]
+===== END EW10 =====
+
+===== BEGIN EW35 =====
+[train-all] device=cuda; records=426575; windows=(35,); parallel_windows=1
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/nn/modules/transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+[EW35] start training on cuda; train=350285 val=37846
+[EW25] epoch 03/30 loss=0.3857 val_AP=0.7589 thr=0.902 P=0.930 POD=0.645 F1=0.762
+[EW30] epoch 01/30 loss=0.4079 val_AP=0.8604 thr=0.530 P=0.911 POD=0.761 F1=0.829
+[EW35] epoch 01/30 loss=0.3590 val_AP=0.9095 thr=0.306 P=0.901 POD=0.816 F1=0.857
+[EW25] epoch 04/30 loss=0.3790 val_AP=0.7599 thr=0.719 P=0.906 POD=0.663 F1=0.766
+[EW30] epoch 02/30 loss=0.3150 val_AP=0.8575 thr=0.613 P=0.901 POD=0.754 F1=0.821
+[EW35] epoch 02/30 loss=0.2515 val_AP=0.9153 thr=0.879 P=0.907 POD=0.828 F1=0.866
+[EW25] epoch 05/30 loss=0.3691 val_AP=0.7568 thr=0.581 P=0.915 POD=0.647 F1=0.758
+[EW30] epoch 03/30 loss=0.3003 val_AP=0.8585 thr=0.891 P=0.906 POD=0.760 F1=0.826
+[EW35] epoch 03/30 loss=0.2416 val_AP=0.9204 thr=0.876 P=0.900 POD=0.822 F1=0.859
+[EW25] epoch 06/30 loss=0.3641 val_AP=0.7602 thr=0.754 P=0.903 POD=0.660 F1=0.763
+[EW30] epoch 04/30 loss=0.2954 val_AP=0.8625 thr=0.843 P=0.921 POD=0.761 F1=0.834
+[EW35] epoch 04/30 loss=0.2369 val_AP=0.9232 thr=0.948 P=0.903 POD=0.836 F1=0.868
+[EW25] epoch 07/30 loss=0.3594 val_AP=0.7600 thr=0.859 P=0.914 POD=0.654 F1=0.763
+[EW30] epoch 05/30 loss=0.2878 val_AP=0.8629 thr=0.808 P=0.901 POD=0.763 F1=0.826
+[EW35] epoch 05/30 loss=0.2321 val_AP=0.9238 thr=0.629 P=0.902 POD=0.838 F1=0.869
+[EW25] epoch 08/30 loss=0.3542 val_AP=0.7624 thr=0.837 P=0.902 POD=0.663 F1=0.764
+[EW30] epoch 06/30 loss=0.2834 val_AP=0.8622 thr=0.890 P=0.911 POD=0.765 F1=0.832
+[EW35] epoch 06/30 loss=0.2301 val_AP=0.9205 thr=0.882 P=0.906 POD=0.809 F1=0.855
+[EW25] epoch 09/30 loss=0.3516 val_AP=0.7629 thr=0.803 P=0.909 POD=0.661 F1=0.765
+[EW30] epoch 07/30 loss=0.2802 val_AP=0.8613 thr=0.858 P=0.901 POD=0.750 F1=0.819
+[EW35] epoch 07/30 loss=0.2258 val_AP=0.9211 thr=0.766 P=0.900 POD=0.829 F1=0.863
+[EW25] epoch 10/30 loss=0.3523 val_AP=0.7585 thr=0.787 P=0.900 POD=0.663 F1=0.763
+[EW30] epoch 08/30 loss=0.2778 val_AP=0.8616 thr=0.883 P=0.918 POD=0.749 F1=0.825
+[EW35] epoch 08/30 loss=0.2245 val_AP=0.9230 thr=0.852 P=0.909 POD=0.831 F1=0.868
+[EW25] epoch 11/30 loss=0.3487 val_AP=0.7595 thr=0.828 P=0.902 POD=0.662 F1=0.764
+[EW30] epoch 09/30 loss=0.2759 val_AP=0.8617 thr=0.894 P=0.906 POD=0.754 F1=0.823
+[EW35] epoch 09/30 loss=0.2221 val_AP=0.9199 thr=0.882 P=0.912 POD=0.812 F1=0.859
+[EW25] epoch 12/30 loss=0.3471 val_AP=0.7579 thr=0.806 P=0.904 POD=0.652 F1=0.758
+[EW30] epoch 10/30 loss=0.2718 val_AP=0.8612 thr=0.865 P=0.920 POD=0.753 F1=0.828
+[EW35] epoch 10/30 loss=0.2200 val_AP=0.9139 thr=0.972 P=0.900 POD=0.822 F1=0.859
+[EW25] epoch 13/30 loss=0.3467 val_AP=0.7634 thr=0.838 P=0.906 POD=0.661 F1=0.764
+[EW30] epoch 11/30 loss=0.2706 val_AP=0.8633 thr=0.882 P=0.910 POD=0.763 F1=0.830
+[EW35] epoch 11/30 loss=0.2197 val_AP=0.9182 thr=0.801 P=0.904 POD=0.822 F1=0.861
+[EW35] early stopping at epoch 11
+[EW35] finished best_epoch=5 thr=0.861 test_F1=0.923
+[
+  {
+    "window": 35,
+    "best_epoch": 5,
+    "threshold": 0.860564649105072,
+    "validation": {
+      "window": 35,
+      "threshold": 0.860564649105072,
+      "n_samples": 37846,
+      "class_accuracy": 0.916160228293611,
+      "off1_accuracy": 0.9834592823548063,
+      "mae_class_index": 0.102996353643714,
+      "average_precision": 0.9237542909442663,
+      "alert": {
+        "tp": 1620,
+        "fp": 94,
+        "tn": 35768,
+        "fn": 364,
+        "precision": 0.9451575262543758,
+        "pod": 0.8165322580645161,
+        "recall": 0.8165322580645161,
+        "f1": 0.8761492698756085,
+        "fpr": 0.0026211588868440133,
+        "far": 0.05484247374562427,
+        "miss_rate": 0.18346774193548387,
+        "accuracy": 0.9878983247899382
+      },
+      "persistence_baseline": {
+        "tp": 1343,
+        "fp": 0,
+        "tn": 35862,
+        "fn": 641,
+        "precision": 1.0,
+        "pod": 0.6769153225806451,
+        "recall": 0.6769153225806451,
+        "f1": 0.8073339344755035,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.3230846774193548,
+        "accuracy": 0.983062939280241
+      },
+      "anticipatory_positive": {
+        "n": 641,
+        "recall": 0.43213728549141966
+      },
+      "event_macro": {
+        "precision": 0.6035380859454981,
+        "pod": 0.5928826113855525,
+        "f1": 0.5902370348786348,
+        "fpr": 0.003995782834152756,
+        "far": 0.02659890035587184,
+        "miss_rate": 0.07835026532677618,
+        "accuracy": 0.9880344323352801
+      },
+      "event_any_station": {
+        "tp": 46,
+        "fp": 0,
+        "tn": 24,
+        "fn": 3,
+        "precision": 1.0,
+        "pod": 0.9387755102040817,
+        "recall": 0.9387755102040817,
+        "f1": 0.968421052631579,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.061224489795918366,
+        "accuracy": 0.958904109589041
+      },
+      "retrospective_positive_lead": {
+        "n": 277,
+        "min": 1,
+        "q1": 5.0,
+        "median": 8.0,
+        "q3": 12.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.8700361010830325,
+        "frac_ge_5": 0.7653429602888087,
+        "frac_ge_10": 0.34657039711191334
+      }
+    },
+    "calibration": {
+      "window": 35,
+      "threshold": 0.860564649105072,
+      "n_samples": 19087,
+      "class_accuracy": 0.9158589615968984,
+      "off1_accuracy": 0.9866925132288993,
+      "mae_class_index": 0.09781526693561063,
+      "average_precision": 0.9195815818979735,
+      "alert": {
+        "tp": 353,
+        "fp": 36,
+        "tn": 18611,
+        "fn": 87,
+        "precision": 0.9074550128534704,
+        "pod": 0.8022727272727272,
+        "recall": 0.8022727272727272,
+        "f1": 0.8516284680337756,
+        "fpr": 0.0019306054593232155,
+        "far": 0.09254498714652956,
+        "miss_rate": 0.19772727272727272,
+        "accuracy": 0.9935558233352544
+      },
+      "persistence_baseline": {
+        "tp": 329,
+        "fp": 0,
+        "tn": 18647,
+        "fn": 111,
+        "precision": 1.0,
+        "pod": 0.7477272727272727,
+        "recall": 0.7477272727272727,
+        "f1": 0.8556566970091027,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.25227272727272726,
+        "accuracy": 0.9941845234976686
+      },
+      "anticipatory_positive": {
+        "n": 111,
+        "recall": 0.21621621621621623
+      },
+      "event_macro": {
+        "precision": 0.6067925754287886,
+        "pod": 0.5952907046657047,
+        "f1": 0.5922544230175191,
+        "fpr": 0.0026885221755798432,
+        "far": 0.032096313460100286,
+        "miss_rate": 0.0991537397787398,
+        "accuracy": 0.9925772339855103
+      },
+      "event_any_station": {
+        "tp": 23,
+        "fp": 0,
+        "tn": 11,
+        "fn": 2,
+        "precision": 1.0,
+        "pod": 0.92,
+        "recall": 0.92,
+        "f1": 0.9583333333333334,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.08,
+        "accuracy": 0.9444444444444444
+      },
+      "retrospective_positive_lead": {
+        "n": 24,
+        "min": 1,
+        "q1": 3.0,
+        "median": 6.0,
+        "q3": 8.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.8333333333333334,
+        "frac_ge_5": 0.5833333333333334,
+        "frac_ge_10": 0.08333333333333333
+      }
+    },
+    "test": {
+      "window": 35,
+      "threshold": 0.860564649105072,
+      "n_samples": 18884,
+      "class_accuracy": 0.929252277059945,
+      "off1_accuracy": 0.9876615123914425,
+      "mae_class_index": 0.08493963143401821,
+      "average_precision": 0.952511655981262,
+      "alert": {
+        "tp": 750,
+        "fp": 17,
+        "tn": 18008,
+        "fn": 109,
+        "precision": 0.9778357235984355,
+        "pod": 0.8731082654249127,
+        "recall": 0.8731082654249127,
+        "f1": 0.922509225092251,
+        "fpr": 0.0009431345353675451,
+        "far": 0.02216427640156454,
+        "miss_rate": 0.12689173457508732,
+        "accuracy": 0.9933276848125397
+      },
+      "persistence_baseline": {
+        "tp": 651,
+        "fp": 0,
+        "tn": 18025,
+        "fn": 208,
+        "precision": 1.0,
+        "pod": 0.7578579743888242,
+        "recall": 0.7578579743888242,
+        "f1": 0.862251655629139,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.2421420256111758,
+        "accuracy": 0.9889853844524465
+      },
+      "anticipatory_positive": {
+        "n": 208,
+        "recall": 0.47596153846153844
+      },
+      "event_macro": {
+        "precision": 0.7187803593591021,
+        "pod": 0.7061268142184339,
+        "f1": 0.7120229890367643,
+        "fpr": 0.0029967426238394195,
+        "far": 0.0034418628631200546,
+        "miss_rate": 0.016095408003788225,
+        "accuracy": 0.9930271017872143
+      },
+      "event_any_station": {
+        "tp": 26,
+        "fp": 0,
+        "tn": 10,
+        "fn": 0,
+        "precision": 1.0,
+        "pod": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.0,
+        "accuracy": 1.0
+      },
+      "retrospective_positive_lead": {
+        "n": 99,
+        "min": 1,
+        "q1": 2.0,
+        "median": 4.0,
+        "q3": 8.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.5959595959595959,
+        "frac_ge_5": 0.43434343434343436,
+        "frac_ge_10": 0.1919191919191919
+      }
+    }
+  }
+]
+===== END EW35 =====
+
+===== BEGIN EW40 =====
+[EW25] epoch 14/30 loss=0.3439 val_AP=0.7583 thr=0.815 P=0.924 POD=0.652 F1=0.765
+[train-all] device=cuda; records=426575; windows=(40,); parallel_windows=1
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/nn/modules/transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+[EW40] start training on cuda; train=350376 val=37841
+/home/rtd/miniconda3/envs/ssif-local/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:224: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+[EW30] epoch 12/30 loss=0.2685 val_AP=0.8654 thr=0.696 P=0.907 POD=0.766 F1=0.831
+[EW25] epoch 15/30 loss=0.3452 val_AP=0.7610 thr=0.806 P=0.903 POD=0.665 F1=0.766
+[EW40] epoch 01/30 loss=0.3122 val_AP=0.9159 thr=0.194 P=0.901 POD=0.840 F1=0.870
+[EW30] epoch 13/30 loss=0.2676 val_AP=0.8529 thr=0.858 P=0.913 POD=0.737 F1=0.816
+[EW25] epoch 16/30 loss=0.3456 val_AP=0.7589 thr=0.796 P=0.917 POD=0.655 F1=0.764
+[EW40] epoch 02/30 loss=0.2078 val_AP=0.9468 thr=0.730 P=0.901 POD=0.872 F1=0.886
+[EW30] epoch 14/30 loss=0.2671 val_AP=0.8613 thr=0.860 P=0.916 POD=0.754 F1=0.827
+[EW40] epoch 03/30 loss=0.1940 val_AP=0.9516 thr=0.260 P=0.907 POD=0.889 F1=0.898
+[EW25] epoch 17/30 loss=0.3449 val_AP=0.7605 thr=0.858 P=0.903 POD=0.665 F1=0.766
+[EW30] epoch 15/30 loss=0.2652 val_AP=0.8601 thr=0.878 P=0.924 POD=0.755 F1=0.831
+[EW40] epoch 04/30 loss=0.1905 val_AP=0.9492 thr=0.410 P=0.903 POD=0.882 F1=0.892
+[EW25] epoch 18/30 loss=0.3430 val_AP=0.7589 thr=0.830 P=0.919 POD=0.656 F1=0.766
+[EW30] epoch 16/30 loss=0.2652 val_AP=0.8628 thr=0.827 P=0.907 POD=0.762 F1=0.828
+[EW40] epoch 05/30 loss=0.1871 val_AP=0.9446 thr=0.343 P=0.900 POD=0.864 F1=0.882
+[EW25] epoch 19/30 loss=0.3446 val_AP=0.7606 thr=0.811 P=0.906 POD=0.663 F1=0.765
+[EW25] early stopping at epoch 19
+[EW25] finished best_epoch=13 thr=0.974 test_F1=0.827
+[
+  {
+    "window": 25,
+    "best_epoch": 13,
+    "threshold": 0.9735519886016846,
+    "validation": {
+      "window": 25,
+      "threshold": 0.9735519886016846,
+      "n_samples": 37844,
+      "class_accuracy": 0.8610611986047987,
+      "off1_accuracy": 0.9636402071662615,
+      "mae_class_index": 0.18959412324278618,
+      "average_precision": 0.7633690848661785,
+      "alert": {
+        "tp": 1233,
+        "fp": 28,
+        "tn": 35832,
+        "fn": 751,
+        "precision": 0.9777954004758128,
+        "pod": 0.6214717741935484,
+        "recall": 0.6214717741935484,
+        "f1": 0.7599383667180277,
+        "fpr": 0.0007808142777467931,
+        "far": 0.022204599524187154,
+        "miss_rate": 0.3785282258064516,
+        "accuracy": 0.9794154951907832
+      },
+      "persistence_baseline": {
+        "tp": 1083,
+        "fp": 0,
+        "tn": 35860,
+        "fn": 901,
+        "precision": 1.0,
+        "pod": 0.545866935483871,
+        "recall": 0.545866935483871,
+        "f1": 0.7062275839582655,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.45413306451612906,
+        "accuracy": 0.9761917344889547
+      },
+      "anticipatory_positive": {
+        "n": 901,
+        "recall": 0.16759156492785793
+      },
+      "event_macro": {
+        "precision": 0.6158684162836953,
+        "pod": 0.559170893809364,
+        "f1": 0.5733100764465432,
+        "fpr": 0.001256574565230048,
+        "far": 0.027967200154660907,
+        "miss_rate": 0.11206198290296474,
+        "accuracy": 0.9792488982167188
+      },
+      "event_any_station": {
+        "tp": 46,
+        "fp": 1,
+        "tn": 23,
+        "fn": 3,
+        "precision": 0.9787234042553191,
+        "pod": 0.9387755102040817,
+        "recall": 0.9387755102040817,
+        "f1": 0.9583333333333333,
+        "fpr": 0.041666666666666664,
+        "far": 0.02127659574468085,
+        "miss_rate": 0.061224489795918366,
+        "accuracy": 0.9452054794520548
+      },
+      "retrospective_positive_lead": {
+        "n": 151,
+        "min": 1,
+        "q1": 4.0,
+        "median": 7.0,
+        "q3": 10.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.8741721854304636,
+        "frac_ge_5": 0.7417218543046358,
+        "frac_ge_10": 0.33112582781456956
+      }
+    },
+    "calibration": {
+      "window": 25,
+      "threshold": 0.9735519886016846,
+      "n_samples": 19087,
+      "class_accuracy": 0.8824854613087442,
+      "off1_accuracy": 0.9708702258081416,
+      "mae_class_index": 0.1485304133703568,
+      "average_precision": 0.8314814951347103,
+      "alert": {
+        "tp": 301,
+        "fp": 31,
+        "tn": 18616,
+        "fn": 139,
+        "precision": 0.9066265060240963,
+        "pod": 0.6840909090909091,
+        "recall": 0.6840909090909091,
+        "f1": 0.7797927461139896,
+        "fpr": 0.001662465812194991,
+        "far": 0.09337349397590361,
+        "miss_rate": 0.3159090909090909,
+        "accuracy": 0.9910934143657987
+      },
+      "persistence_baseline": {
+        "tp": 269,
+        "fp": 0,
+        "tn": 18647,
+        "fn": 171,
+        "precision": 1.0,
+        "pod": 0.6113636363636363,
+        "recall": 0.6113636363636363,
+        "f1": 0.7588152327221438,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.3886363636363636,
+        "accuracy": 0.9910410226855976
+      },
+      "anticipatory_positive": {
+        "n": 171,
+        "recall": 0.1871345029239766
+      },
+      "event_macro": {
+        "precision": 0.625990612764753,
+        "pod": 0.5767679381809816,
+        "f1": 0.5911720301258517,
+        "fpr": 0.002254651687398395,
+        "far": 0.012898276124135834,
+        "miss_rate": 0.1176765062634628,
+        "accuracy": 0.9896713305342105
+      },
+      "event_any_station": {
+        "tp": 23,
+        "fp": 0,
+        "tn": 11,
+        "fn": 2,
+        "precision": 1.0,
+        "pod": 0.92,
+        "recall": 0.92,
+        "f1": 0.9583333333333334,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.08,
+        "accuracy": 0.9444444444444444
+      },
+      "retrospective_positive_lead": {
+        "n": 32,
+        "min": 1,
+        "q1": 5.75,
+        "median": 9.0,
+        "q3": 14.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.9375,
+        "frac_ge_5": 0.78125,
+        "frac_ge_10": 0.5
+      }
+    },
+    "test": {
+      "window": 25,
+      "threshold": 0.9735519886016846,
+      "n_samples": 18879,
+      "class_accuracy": 0.8941151544043646,
+      "off1_accuracy": 0.977541183325388,
+      "mae_class_index": 0.13342867736638594,
+      "average_precision": 0.8953002258759811,
+      "alert": {
+        "tp": 613,
+        "fp": 8,
+        "tn": 18010,
+        "fn": 248,
+        "precision": 0.9871175523349437,
+        "pod": 0.7119628339140535,
+        "recall": 0.7119628339140535,
+        "f1": 0.8272604588394062,
+        "fpr": 0.000444000444000444,
+        "far": 0.01288244766505636,
+        "miss_rate": 0.2880371660859466,
+        "accuracy": 0.9864399597436305
+      },
+      "persistence_baseline": {
+        "tp": 490,
+        "fp": 0,
+        "tn": 18018,
+        "fn": 371,
+        "precision": 1.0,
+        "pod": 0.5691056910569106,
+        "recall": 0.5691056910569106,
+        "f1": 0.7253886010362695,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.43089430894308944,
+        "accuracy": 0.9803485354097144
+      },
+      "anticipatory_positive": {
+        "n": 371,
+        "recall": 0.33153638814016173
+      },
+      "event_macro": {
+        "precision": 0.7157392343244946,
+        "pod": 0.687452444382331,
+        "f1": 0.6984594438051744,
+        "fpr": 0.0008080916602643529,
+        "far": 0.006482987897727644,
+        "miss_rate": 0.03476977783989124,
+        "accuracy": 0.9860549760053057
+      },
+      "event_any_station": {
+        "tp": 26,
+        "fp": 0,
+        "tn": 10,
+        "fn": 0,
+        "precision": 1.0,
+        "pod": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.0,
+        "accuracy": 1.0
+      },
+      "retrospective_positive_lead": {
+        "n": 123,
+        "min": 1,
+        "q1": 5.0,
+        "median": 8.0,
+        "q3": 11.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.9024390243902439,
+        "frac_ge_5": 0.7804878048780488,
+        "frac_ge_10": 0.3983739837398374
+      }
+    }
+  }
+]
+===== END EW25 =====
+[EW30] epoch 17/30 loss=0.2648 val_AP=0.8620 thr=0.861 P=0.909 POD=0.759 F1=0.827
+[EW40] epoch 06/30 loss=0.1852 val_AP=0.9523 thr=0.958 P=0.901 POD=0.890 F1=0.895
+[EW30] epoch 18/30 loss=0.2652 val_AP=0.8616 thr=0.876 P=0.916 POD=0.760 F1=0.831
+[EW30] early stopping at epoch 18
+[EW30] finished best_epoch=12 thr=0.787 test_F1=0.896
+[
+  {
+    "window": 30,
+    "best_epoch": 12,
+    "threshold": 0.7873654961585999,
+    "validation": {
+      "window": 30,
+      "threshold": 0.7873654961585999,
+      "n_samples": 37844,
+      "class_accuracy": 0.8860057076418983,
+      "off1_accuracy": 0.9772487052108657,
+      "mae_class_index": 0.14327238135503648,
+      "average_precision": 0.8653914528429203,
+      "alert": {
+        "tp": 1499,
+        "fp": 111,
+        "tn": 35749,
+        "fn": 485,
+        "precision": 0.931055900621118,
+        "pod": 0.7555443548387096,
+        "recall": 0.7555443548387096,
+        "f1": 0.8341680578742348,
+        "fpr": 0.0030953708867819296,
+        "far": 0.06894409937888199,
+        "miss_rate": 0.2444556451612903,
+        "accuracy": 0.984251136243526
+      },
+      "persistence_baseline": {
+        "tp": 1191,
+        "fp": 0,
+        "tn": 35860,
+        "fn": 793,
+        "precision": 1.0,
+        "pod": 0.6003024193548387,
+        "recall": 0.6003024193548387,
+        "f1": 0.750236220472441,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.3996975806451613,
+        "accuracy": 0.9790455554381143
+      },
+      "anticipatory_positive": {
+        "n": 793,
+        "recall": 0.3896595208070618
+      },
+      "event_macro": {
+        "precision": 0.5868067126735347,
+        "pod": 0.5773902584926002,
+        "f1": 0.5720850291612206,
+        "fpr": 0.004295264783405705,
+        "far": 0.043330273627835245,
+        "miss_rate": 0.09384261821972857,
+        "accuracy": 0.9842982829151763
+      },
+      "event_any_station": {
+        "tp": 46,
+        "fp": 0,
+        "tn": 24,
+        "fn": 3,
+        "precision": 1.0,
+        "pod": 0.9387755102040817,
+        "recall": 0.9387755102040817,
+        "f1": 0.968421052631579,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.061224489795918366,
+        "accuracy": 0.958904109589041
+      },
+      "retrospective_positive_lead": {
+        "n": 309,
+        "min": 1,
+        "q1": 5.0,
+        "median": 9.0,
+        "q3": 13.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.9061488673139159,
+        "frac_ge_5": 0.7896440129449838,
+        "frac_ge_10": 0.49838187702265374
+      }
+    },
+    "calibration": {
+      "window": 30,
+      "threshold": 0.7873654961585999,
+      "n_samples": 19084,
+      "class_accuracy": 0.8998113603018235,
+      "off1_accuracy": 0.9815028295954726,
+      "mae_class_index": 0.11931460909662545,
+      "average_precision": 0.8817541295298849,
+      "alert": {
+        "tp": 330,
+        "fp": 35,
+        "tn": 18609,
+        "fn": 110,
+        "precision": 0.9041095890410958,
+        "pod": 0.75,
+        "recall": 0.75,
+        "f1": 0.8198757763975154,
+        "fpr": 0.0018772795537438317,
+        "far": 0.0958904109589041,
+        "miss_rate": 0.25,
+        "accuracy": 0.9924020121567806
+      },
+      "persistence_baseline": {
+        "tp": 295,
+        "fp": 0,
+        "tn": 18644,
+        "fn": 145,
+        "precision": 1.0,
+        "pod": 0.6704545454545454,
+        "recall": 0.6704545454545454,
+        "f1": 0.8027210884353742,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.32954545454545453,
+        "accuracy": 0.9924020121567806
+      },
+      "anticipatory_positive": {
+        "n": 145,
+        "recall": 0.2413793103448276
+      },
+      "event_macro": {
+        "precision": 0.6067818964975162,
+        "pod": 0.587120885354581,
+        "f1": 0.5845772244122496,
+        "fpr": 0.0024326024122644373,
+        "far": 0.0321069923913727,
+        "miss_rate": 0.10732355908986345,
+        "accuracy": 0.9913809179616356
+      },
+      "event_any_station": {
+        "tp": 23,
+        "fp": 0,
+        "tn": 11,
+        "fn": 2,
+        "precision": 1.0,
+        "pod": 0.92,
+        "recall": 0.92,
+        "f1": 0.9583333333333334,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.08,
+        "accuracy": 0.9444444444444444
+      },
+      "retrospective_positive_lead": {
+        "n": 35,
+        "min": 2,
+        "q1": 4.5,
+        "median": 8.0,
+        "q3": 11.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.9142857142857143,
+        "frac_ge_5": 0.7428571428571429,
+        "frac_ge_10": 0.34285714285714286
+      }
+    },
+    "test": {
+      "window": 30,
+      "threshold": 0.7873654961585999,
+      "n_samples": 18878,
+      "class_accuracy": 0.9082000211886853,
+      "off1_accuracy": 0.9845852314863862,
+      "mae_class_index": 0.11012819154571458,
+      "average_precision": 0.9330360056796719,
+      "alert": {
+        "tp": 715,
+        "fp": 21,
+        "tn": 17997,
+        "fn": 145,
+        "precision": 0.9714673913043478,
+        "pod": 0.8313953488372093,
+        "recall": 0.8313953488372093,
+        "f1": 0.8959899749373433,
+        "fpr": 0.0011655011655011655,
+        "far": 0.028532608695652172,
+        "miss_rate": 0.1686046511627907,
+        "accuracy": 0.9912066956245364
+      },
+      "persistence_baseline": {
+        "tp": 574,
+        "fp": 0,
+        "tn": 18018,
+        "fn": 286,
+        "precision": 1.0,
+        "pod": 0.6674418604651163,
+        "recall": 0.6674418604651163,
+        "f1": 0.8005578800557881,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.3325581395348837,
+        "accuracy": 0.9848500900519123
+      },
+      "anticipatory_positive": {
+        "n": 286,
+        "recall": 0.493006993006993
+      },
+      "event_macro": {
+        "precision": 0.7123784507784076,
+        "pod": 0.6994285736779123,
+        "f1": 0.7048999092108884,
+        "fpr": 0.002679341288692078,
+        "far": 0.009843771443814672,
+        "miss_rate": 0.02279364854430985,
+        "accuracy": 0.9909694330039083
+      },
+      "event_any_station": {
+        "tp": 26,
+        "fp": 0,
+        "tn": 10,
+        "fn": 0,
+        "precision": 1.0,
+        "pod": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.0,
+        "accuracy": 1.0
+      },
+      "retrospective_positive_lead": {
+        "n": 141,
+        "min": 1,
+        "q1": 4.0,
+        "median": 6.0,
+        "q3": 10.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.8794326241134752,
+        "frac_ge_5": 0.7021276595744681,
+        "frac_ge_10": 0.2553191489361702
+      }
+    }
+  }
+]
+===== END EW30 =====
+[EW40] epoch 07/30 loss=0.1807 val_AP=0.9503 thr=0.717 P=0.908 POD=0.887 F1=0.897
+[EW40] epoch 08/30 loss=0.1772 val_AP=0.9526 thr=0.683 P=0.901 POD=0.892 F1=0.897
+[EW40] epoch 09/30 loss=0.1757 val_AP=0.9494 thr=0.738 P=0.900 POD=0.887 F1=0.893
+[EW40] epoch 10/30 loss=0.1755 val_AP=0.9515 thr=0.623 P=0.901 POD=0.892 F1=0.896
+[EW40] epoch 11/30 loss=0.1725 val_AP=0.9524 thr=0.808 P=0.902 POD=0.882 F1=0.892
+[EW40] epoch 12/30 loss=0.1714 val_AP=0.9479 thr=0.552 P=0.908 POD=0.877 F1=0.892
+[EW40] epoch 13/30 loss=0.1699 val_AP=0.9500 thr=0.722 P=0.910 POD=0.877 F1=0.893
+[EW40] epoch 14/30 loss=0.1693 val_AP=0.9489 thr=0.784 P=0.900 POD=0.884 F1=0.892
+[EW40] early stopping at epoch 14
+[EW40] finished best_epoch=8 thr=0.713 test_F1=0.942
+[
+  {
+    "window": 40,
+    "best_epoch": 8,
+    "threshold": 0.7131136059761047,
+    "validation": {
+      "window": 40,
+      "threshold": 0.7131136059761047,
+      "n_samples": 37841,
+      "class_accuracy": 0.9395893343199175,
+      "off1_accuracy": 0.9894823075500119,
+      "mae_class_index": 0.07209111809941597,
+      "average_precision": 0.9526208360386399,
+      "alert": {
+        "tp": 1755,
+        "fp": 164,
+        "tn": 35693,
+        "fn": 229,
+        "precision": 0.914538822303283,
+        "pod": 0.8845766129032258,
+        "recall": 0.8845766129032258,
+        "f1": 0.8993082244427364,
+        "fpr": 0.004573723401288451,
+        "far": 0.08546117769671704,
+        "miss_rate": 0.11542338709677419,
+        "accuracy": 0.9896144393647103
+      },
+      "persistence_baseline": {
+        "tp": 1461,
+        "fp": 0,
+        "tn": 35857,
+        "fn": 523,
+        "precision": 1.0,
+        "pod": 0.7363911290322581,
+        "recall": 0.7363911290322581,
+        "f1": 0.8481857764876634,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.26360887096774194,
+        "accuracy": 0.9861790121825533
+      },
+      "anticipatory_positive": {
+        "n": 523,
+        "recall": 0.5621414913957935
+      },
+      "event_macro": {
+        "precision": 0.5968941781522731,
+        "pod": 0.6166378553820433,
+        "f1": 0.5962889762913579,
+        "fpr": 0.007800442597724238,
+        "far": 0.08803732869704194,
+        "miss_rate": 0.05459502133028548,
+        "accuracy": 0.9896618516330035
+      },
+      "event_any_station": {
+        "tp": 47,
+        "fp": 3,
+        "tn": 21,
+        "fn": 2,
+        "precision": 0.94,
+        "pod": 0.9591836734693877,
+        "recall": 0.9591836734693877,
+        "f1": 0.9494949494949495,
+        "fpr": 0.125,
+        "far": 0.06,
+        "miss_rate": 0.04081632653061224,
+        "accuracy": 0.9315068493150684
+      },
+      "retrospective_positive_lead": {
+        "n": 294,
+        "min": 1,
+        "q1": 3.0,
+        "median": 6.0,
+        "q3": 9.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.8027210884353742,
+        "frac_ge_5": 0.6190476190476191,
+        "frac_ge_10": 0.22448979591836735
+      }
+    },
+    "calibration": {
+      "window": 40,
+      "threshold": 0.7131136059761047,
+      "n_samples": 19094,
+      "class_accuracy": 0.9427568869802032,
+      "off1_accuracy": 0.9917775217345763,
+      "mae_class_index": 0.06551796375824867,
+      "average_precision": 0.9539514155143252,
+      "alert": {
+        "tp": 397,
+        "fp": 43,
+        "tn": 18611,
+        "fn": 43,
+        "precision": 0.9022727272727272,
+        "pod": 0.9022727272727272,
+        "recall": 0.9022727272727272,
+        "f1": 0.9022727272727272,
+        "fpr": 0.0023051356277474,
+        "far": 0.09772727272727273,
+        "miss_rate": 0.09772727272727273,
+        "accuracy": 0.9954959673195768
+      },
+      "persistence_baseline": {
+        "tp": 372,
+        "fp": 0,
+        "tn": 18654,
+        "fn": 68,
+        "precision": 1.0,
+        "pod": 0.8454545454545455,
+        "recall": 0.8454545454545455,
+        "f1": 0.916256157635468,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.15454545454545454,
+        "accuracy": 0.996438671834084
+      },
+      "anticipatory_positive": {
+        "n": 68,
+        "recall": 0.36764705882352944
+      },
+      "event_macro": {
+        "precision": 0.6528941288849825,
+        "pod": 0.6167403198653199,
+        "f1": 0.6229460958038002,
+        "fpr": 0.0031813758552716002,
+        "far": 0.013772537781684123,
+        "miss_rate": 0.07770412457912458,
+        "accuracy": 0.9950666128932377
+      },
+      "event_any_station": {
+        "tp": 24,
+        "fp": 0,
+        "tn": 11,
+        "fn": 1,
+        "precision": 1.0,
+        "pod": 0.96,
+        "recall": 0.96,
+        "f1": 0.9795918367346939,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.04,
+        "accuracy": 0.9722222222222222
+      },
+      "retrospective_positive_lead": {
+        "n": 25,
+        "min": 1,
+        "q1": 2.0,
+        "median": 3.0,
+        "q3": 4.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.6,
+        "frac_ge_5": 0.2,
+        "frac_ge_10": 0.08
+      }
+    },
+    "test": {
+      "window": 40,
+      "threshold": 0.7131136059761047,
+      "n_samples": 18886,
+      "class_accuracy": 0.9558932542624166,
+      "off1_accuracy": 0.9929047972042783,
+      "mae_class_index": 0.052260934025203855,
+      "average_precision": 0.9713678590782012,
+      "alert": {
+        "tp": 797,
+        "fp": 35,
+        "tn": 17991,
+        "fn": 63,
+        "precision": 0.9579326923076923,
+        "pod": 0.9267441860465117,
+        "recall": 0.9267441860465117,
+        "f1": 0.9420803782505911,
+        "fpr": 0.0019416398535448795,
+        "far": 0.042067307692307696,
+        "miss_rate": 0.07325581395348837,
+        "accuracy": 0.9948109710896961
+      },
+      "persistence_baseline": {
+        "tp": 753,
+        "fp": 0,
+        "tn": 18026,
+        "fn": 107,
+        "precision": 1.0,
+        "pod": 0.8755813953488372,
+        "recall": 0.8755813953488372,
+        "f1": 0.9336639801611903,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.12441860465116279,
+        "accuracy": 0.9943344276183417
+      },
+      "anticipatory_positive": {
+        "n": 107,
+        "recall": 0.411214953271028
+      },
+      "event_macro": {
+        "precision": 0.664891925598845,
+        "pod": 0.7165031399224685,
+        "f1": 0.6834045009351182,
+        "fpr": 0.005216580611385584,
+        "far": 0.05733029662337715,
+        "miss_rate": 0.0057190822997537525,
+        "accuracy": 0.9943872925262589
+      },
+      "event_any_station": {
+        "tp": 26,
+        "fp": 0,
+        "tn": 10,
+        "fn": 0,
+        "precision": 1.0,
+        "pod": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": 0.0,
+        "far": 0.0,
+        "miss_rate": 0.0,
+        "accuracy": 1.0
+      },
+      "retrospective_positive_lead": {
+        "n": 44,
+        "min": 1,
+        "q1": 3.75,
+        "median": 5.5,
+        "q3": 9.0,
+        "frac_ge_1": 1.0,
+        "frac_ge_3": 0.8636363636363636,
+        "frac_ge_5": 0.6363636363636364,
+        "frac_ge_10": 0.22727272727272727
+      }
+    }
+  }
+]
+===== END EW40 =====
